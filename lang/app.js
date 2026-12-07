@@ -127,15 +127,17 @@
   let state = load();
 
   // 侧栏：展开当前页所在目录并高亮
+  const curPath = decodeURIComponent(location.pathname);
   document.querySelectorAll("nav.side a.pg").forEach((a) => {
-    const href = a.getAttribute("href") || "";
-    if (href && (location.pathname === href || location.pathname.endsWith(href.replace(BASE, "")))) {
-      a.classList.add("cur");
-      for (let p = a.parentElement; p; p = p.parentElement) {
-        if (p.tagName === "DETAILS") p.open = true;
-      }
-      if (a.scrollIntoView) a.scrollIntoView({ block: "center" });
+    let ap = "";
+    try { ap = decodeURIComponent(new URL(a.href, location.origin).pathname); } catch (e) {}
+    if (!ap || ap !== curPath) return;
+    a.classList.add("cur");
+    a.setAttribute("aria-current", "page");
+    for (let p = a.parentElement; p; p = p.parentElement) {
+      if (p.tagName === "DETAILS") { p.open = true; p.classList.add("cur-branch"); }
     }
+    if (a.scrollIntoView) a.scrollIntoView({ block: "center" });
   });
 
   // 页内学习条

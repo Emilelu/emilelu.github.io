@@ -178,3 +178,18 @@ section.board em{color:var(--dim);font-style:normal;font-size:.8em}
 .ten-quick{white-space:pre-wrap;font-family:inherit;font-size:.95em;line-height:1.65;background:var(--code);border-radius:8px;padding:.8rem .9rem;margin:.4rem 0 .9rem;overflow:auto;max-height:46vh}
 .ten-q{margin:.2rem 0 .8rem;line-height:1.6}
 .ten-q strong{color:var(--dim);font-weight:600;font-size:.85em;letter-spacing:.06em}
+
+/* 侧栏：当前页与所在分支 */
+.side a.pg.cur {
+  background: var(--card);
+  border-left: 3px solid var(--accent, #c0392b);
+  padding-left: 7px;
+  font-weight: 600;
+}
+.side a.pg.cur::after {
+  content: "·";
+  margin-left: 4px;
+  color: var(--accent, #c0392b);
+}
+.side details.cur-branch > summary { color: var(--fg); font-weight: 600; }
+.side details.cur-branch > summary::-webkit-details-marker { color: var(--accent, #c0392b); }
