@@ -28,6 +28,7 @@
     }
     it.last = now;
     it.next = now + LADDER[it.box] * DAY;
+    if (!it.done) it.done = now;   // 在十分钟/练习里答过题，就算「学过」，要排进复习队列
     s.items[slug] = it;
     return touch(s, now);
   }
