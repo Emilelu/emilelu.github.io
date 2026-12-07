@@ -114,3 +114,101 @@
     }
   });
 })();
+
+/* 学习闭环：进度、复习调度、侧栏定位。状态只存本机 localStorage，可导出搬运。 */
+(() => {
+  const S = window.SRS;
+  const BASE = window.__BASE || "";
+  if (!S) return;
+  const KEY = S.KEY;
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || S.empty(); } catch (e) { return S.empty(); } };
+  const save = (st) => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+  const ymd = (ts) => new Date(ts).toLocaleDateString("zh-CN", { month: "numeric", day: "numeric" });
+  let state = load();
+
+  // 侧栏：展开当前页所在目录并高亮
+  document.querySelectorAll("nav.side a.pg").forEach((a) => {
+    const href = a.getAttribute("href") || "";
+    if (href && (location.pathname === href || location.pathname.endsWith(href.replace(BASE, "")))) {
+      a.classList.add("cur");
+      for (let p = a.parentElement; p; p = p.parentElement) {
+        if (p.tagName === "DETAILS") p.open = true;
+      }
+      if (a.scrollIntoView) a.scrollIntoView({ block: "center" });
+    }
+  });
+
+  // 页内学习条
+  const bar = document.querySelector(".study");
+  const orderP = fetch(BASE + "/order.json").then((r) => r.json()).catch(() => []);
+  if (bar) {
+    const slug = bar.dataset.slug;
+    const btn = bar.querySelector('[data-act="done"]');
+    const rev = bar.querySelector(".rev");
+    const meta = bar.querySelector(".meta");
+    const cur = () => state.items[slug] || {};
+    const paint = () => {
+      const i = cur();
+      btn.textContent = i.done ? "已读完" : "标记读完";
+      btn.classList.toggle("on", !!i.done);
+      rev.hidden = !i.done;
+      const parts = [];
+      if (i.done) parts.push("读完 " + ymd(i.done));
+      if (i.next) parts.push((i.next <= Date.now() ? "该复习了（" : "下次 ") + ymd(i.next) + (i.next <= Date.now() ? "）" : ""));
+      if (i.box) parts.push("第 " + (i.box + 1) + " 档");
+      meta.textContent = parts.join(" · ");
+    };
+    btn.addEventListener("click", () => { state = S.markDone(state, slug, !cur().done); save(state); paint(); });
+    rev.querySelector('[data-act="ok"]').addEventListener("click", () => { state = S.review(state, slug, true); save(state); paint(); });
+    rev.querySelector('[data-act="no"]').addEventListener("click", () => { state = S.review(state, slug, false); save(state); paint(); });
+    paint();
+    orderP.then((order) => { if (!order.some((o) => o.slug === slug)) bar.hidden = true; });
+  }
+
+  // 首页看板
+  const board = document.getElementById("board");
+  if (board) {
+    orderP.then((order) => {
+      if (!order.length) return;
+      const slugs = order.map((o) => o.slug);
+      const st = S.stats(state, slugs);
+      const due = S.due(state);
+      const nx = S.nextLesson(state, slugs);
+      const nxo = order.find((o) => o.slug === nx);
+      const set = (id, txt) => { const el = document.getElementById(id); if (el) el.textContent = txt; };
+      set("b-prog", st.done + " / " + st.total);
+      set("b-progsub", st.pct + "%" + (st.weak ? " · 薄弱 " + st.weak : ""));
+      set("b-due", due.length ? due.length + " 课" : "无");
+      set("b-duesub", due.length ? "最早逾期 " + due[0].overdueDays + " 天" : "今天可以按路线学新课");
+      set("b-streak", st.streak + " 天");
+      if (nxo) {
+        set("b-next", nxo.title);
+        set("b-nextsub", "第 " + (order.indexOf(nxo) + 1) + " 课 · 第 " + (Math.floor(order.indexOf(nxo) / 3) + 1) + " 周");
+        const b = document.getElementById("b-next");
+        b.style.cursor = "pointer";
+        b.addEventListener("click", () => { location.href = BASE + "/" + nxo.slug + ".html"; });
+      } else set("b-next", "全部读完");
+      const rv = document.getElementById("b-review");
+      if (rv) rv.addEventListener("click", (e) => { e.preventDefault(); if (due.length) location.href = BASE + "/" + due[0].slug + ".html"; });
+      const ex = document.getElementById("b-export");
+      if (ex) ex.addEventListener("click", (e) => {
+        e.preventDefault();
+        const blob = new Blob([JSON.stringify(state, null, 1)], { type: "application/json" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "lpn-progress.json";
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      });
+      const imp = document.getElementById("b-import");
+      if (imp) imp.addEventListener("change", async () => {
+        const f = imp.files && imp.files[0];
+        if (!f) return;
+        try {
+          const next = JSON.parse(await f.text());
+          if (next && next.items) { state = next; save(state); location.reload(); }
+        } catch (e) {}
+      });
+    });
+  }
+})();
