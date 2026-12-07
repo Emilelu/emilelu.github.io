@@ -57,6 +57,9 @@ const fold = (s) => String(s).replace(/[連読補動詞語學漢體讀單習書�
     return (start ? "…" : "") + x.slice(start, i + q.length + 60) + "…";
   };
 
+  // 聚焦就先拉索引：第一次按键不必再等 580KB
+  input.addEventListener("focus", () => { load(); }, { once: true });
+
   let timer = 0;
   input.addEventListener("input", () => {
     clearTimeout(timer);
