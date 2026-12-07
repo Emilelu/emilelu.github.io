@@ -116,7 +116,7 @@
   const BASE = window.__BASE || "";
   if (!S) return;
   const KEY = S.KEY;
-  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || S.empty(); } catch (e) { return S.empty(); } };
+  const load = () => S.load(localStorage);
   const save = (st) => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
   const ymd = (ts) => new Date(ts).toLocaleDateString("zh-CN", { month: "numeric", day: "numeric" });
   let state = load();

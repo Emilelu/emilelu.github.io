@@ -4,7 +4,7 @@
   const BASE = window.__BASE || "";
   const host = document.getElementById("pt");
   if (!S || !host) return;
-  const load = () => { try { return JSON.parse(localStorage.getItem(S.KEY)) || S.empty(); } catch (e) { return S.empty(); } };
+  const load = () => S.load(localStorage);
   const save = (st) => { try { localStorage.setItem(S.KEY, JSON.stringify(st)); } catch (e) {} };
   let state = load();
   const today = () => new Date().toISOString().slice(0, 10);

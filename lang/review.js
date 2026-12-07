@@ -5,7 +5,7 @@
   const CAP = 12;
   const host = document.getElementById("rv");
   if (!S || !host) return;
-  const load = () => { try { return JSON.parse(localStorage.getItem(S.KEY)) || S.empty(); } catch (e) { return S.empty(); } };
+  const load = () => S.load(localStorage);
   const save = (st) => { try { localStorage.setItem(S.KEY, JSON.stringify(st)); } catch (e) {} };
   let state = load();
 

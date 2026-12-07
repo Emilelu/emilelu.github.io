@@ -85,7 +85,27 @@
     return state;
   }
 
+
+  /** 读取并迁移：旧 id 的进度按 id-migrate 映射改名（只做一次，写回本地） */
+  function load(store) {
+    const KEY_ = "lpn.v1";
+    let st;
+    try { st = JSON.parse(store.getItem(KEY_)) || empty(); } catch (e) { st = empty(); }
+    const map = (typeof self !== "undefined" && self.__IDMIG) || {};
+    let changed = false;
+    if (!st.migrated) {
+      for (const o of Object.keys(map)) {
+        const n = map[o];
+        if (st.items && st.items[o]) { st.items[n] = st.items[o]; delete st.items[o]; changed = true; }
+      }
+      st.migrated = 1;
+      changed = true;
+    }
+    if (changed) { try { store.setItem(KEY_, JSON.stringify(st)); } catch (e) {} }
+    return st;
+  }
+
   const clone = (s) => JSON.parse(JSON.stringify(s));
 
-  return { KEY, LADDER, DAY, empty, review, markDone, due, nextLesson, stats, dayOf };
+  return { KEY, LADDER, DAY, empty, load, review, markDone, due, nextLesson, stats, dayOf };
 });
