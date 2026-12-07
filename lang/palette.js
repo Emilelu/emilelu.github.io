@@ -39,11 +39,15 @@
     return s;
   };
 
+  let loading = null;
   const load = () => {
-    if (!docs) {
-      docs = fetch(`${BASE}/search.json`).then((r) => r.json()).catch(() => []);
+    if (!loading) {
+      loading = fetch(`${BASE}/search.json`)
+        .then((r) => r.json())
+        .catch(() => [])
+        .then((list) => { docs = Array.isArray(list) ? list : []; return docs; });
     }
-    return docs;
+    return loading;
   };
 
 
@@ -69,7 +73,7 @@
     hits = q ? [] : FIXED.slice();
     if (q) {
       const ql = norm(q);
-      hits = (docs || []).map((d) => ({ d, s: score(d, ql) }))
+      hits = (Array.isArray(docs) ? docs : []).map((d) => ({ d, s: score(d, ql) }))
         .filter((r) => r.s > 0)
         .sort((a, b) => b.s - a.s)
         .slice(0, 20)
