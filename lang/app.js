@@ -167,50 +167,6 @@
     orderP.then((order) => { if (!order.some((o) => o.slug === slug)) bar.hidden = true; });
   }
 
-  // 首页看板
-  const board = document.getElementById("board");
-  if (board) {
-    orderP.then((order) => {
-      if (!order.length) return;
-      const slugs = order.map((o) => o.slug);
-      const st = S.stats(state, slugs);
-      const due = S.due(state);
-      const nx = S.nextLesson(state, slugs);
-      const nxo = order.find((o) => o.slug === nx);
-      const set = (id, txt) => { const el = document.getElementById(id); if (el) el.textContent = txt; };
-      set("b-prog", st.done + " / " + st.total);
-      set("b-progsub", st.pct + "%" + (st.weak ? " · 薄弱 " + st.weak : ""));
-      set("b-due", due.length ? due.length + " 课" : "无");
-      set("b-duesub", due.length ? "最早逾期 " + due[0].overdueDays + " 天" : "今天可以按路线学新课");
-      set("b-streak", st.streak + " 天");
-      if (nxo) {
-        set("b-next", nxo.title);
-        set("b-nextsub", "第 " + (order.indexOf(nxo) + 1) + " 课 · 第 " + (Math.floor(order.indexOf(nxo) / 3) + 1) + " 周");
-        const b = document.getElementById("b-next");
-        b.style.cursor = "pointer";
-        b.addEventListener("click", () => { location.href = BASE + "/" + nxo.slug + ".html"; });
-      } else set("b-next", "全部读完");
-      const ex = document.getElementById("b-export");
-      if (ex) ex.addEventListener("click", (e) => {
-        e.preventDefault();
-        const blob = new Blob([JSON.stringify(state, null, 1)], { type: "application/json" });
-        const a = document.createElement("a");
-        a.href = URL.createObjectURL(blob);
-        a.download = "lpn-progress.json";
-        a.click();
-        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-      });
-      const imp = document.getElementById("b-import");
-      if (imp) imp.addEventListener("change", async () => {
-        const f = imp.files && imp.files[0];
-        if (!f) return;
-        try {
-          const next = JSON.parse(await f.text());
-          if (next && next.items) { state = next; save(state); location.reload(); }
-        } catch (e) {}
-      });
-    });
-  }
 })();
 
 

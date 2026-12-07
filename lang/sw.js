@@ -1,5 +1,5 @@
 // 离线壳：静态资源 cache-first，页面与 JSON 下次打开先用缓存、后台更新
-const V = "lang-v5";
+const V = "lang-v6";
 const CORE = ["./", "./index.html", "./style.css", "./app.js", "./srs.js", "./palette.js", "./stats.js", "./review.js", "./practice.js", "./search.json", "./units.json", "./practice.json", "./output.json", "./courses.json", "./t/", "./t/ja-grammar/", "./t/ja-classical/", "./t/ja-other/", "./t/en-toeic/", "./t/en-ielts/", "./t/ling/", "./path/ja-grammar/", "./path/en-toeic/", "./path/ielts/", "./ja/", "./en/", "./ling/", "./stats.html", "./manifest.webmanifest", "./icon.svg"];
 
 self.addEventListener("install", (e) => {
