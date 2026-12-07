@@ -329,3 +329,5 @@ section.board em{color:var(--dim);font-style:normal;font-size:.8em}
 .lessonlist{margin:0;padding-left:20px}
 .lessonlist li{margin:5px 0}
 .lessonlist .meta{color:var(--muted);font-size:12px;margin-left:8px}
+footer .ftools{opacity:.9}
+footer .fnote{color:var(--muted);font-size:12px}

@@ -2,16 +2,15 @@
 (() => {
   const BASE = window.__BASE || "";
   const FIXED = [
-    { t: "课程线总览", u: `${BASE}/t/`, k: "track" },
-    { t: "日语语法路径", u: `${BASE}/path/ja-grammar/`, k: "path" },
-    { t: "托业路径", u: `${BASE}/path/en-toeic/`, k: "path" },
-    { t: "雅思路径", u: `${BASE}/path/ielts/`, k: "path" },
-    { t: "今日复习", u: `${BASE}/review.html`, k: "review" },
-    { t: "随机练习", u: `${BASE}/practice.html`, k: "practice" },
-    { t: "学习统计", u: `${BASE}/stats.html`, k: "stats" },
-    { t: "总索引", u: `${BASE}/`, k: "home" },
+    { t: "日语（87 页）", u: `${BASE}/ja/`, k: "route" },
+    { t: "英语（53 页）", u: `${BASE}/en/`, k: "route" },
+    { t: "通识（5 页）", u: `${BASE}/ling/`, k: "route" },
+    { t: "2.0 与 1.0 对照表", u: `${BASE}/l/gm-00-03/`, k: "map" },
+    { t: "首页", u: `${BASE}/`, k: "home" },
+    { t: "今日复习 · 工具", u: `${BASE}/review.html`, k: "review" },
+    { t: "随机练习 · 工具", u: `${BASE}/practice.html`, k: "practice" },
+    { t: "学习统计 · 工具", u: `${BASE}/stats.html`, k: "stats" },
   ];
-
   const wrap = document.createElement("div");
   wrap.className = "cmdk";
   wrap.hidden = true;
