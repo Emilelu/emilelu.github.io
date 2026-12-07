@@ -188,8 +188,6 @@
         b.style.cursor = "pointer";
         b.addEventListener("click", () => { location.href = BASE + "/" + nxo.slug + ".html"; });
       } else set("b-next", "全部读完");
-      const rv = document.getElementById("b-review");
-      if (rv) rv.addEventListener("click", (e) => { e.preventDefault(); if (due.length) location.href = BASE + "/" + due[0].slug + ".html"; });
       const ex = document.getElementById("b-export");
       if (ex) ex.addEventListener("click", (e) => {
         e.preventDefault();

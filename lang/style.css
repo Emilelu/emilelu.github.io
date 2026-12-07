@@ -156,3 +156,14 @@ section.board strong.sm{font-size:1.02em;line-height:1.35}
 section.board em{color:var(--dim);font-style:normal;font-size:.8em}
 .board-actions{font-size:.9em;color:var(--dim)}
 .board-actions a{text-decoration:none;border-bottom:1px dotted var(--line)}
+
+/* 复习页 */
+.rv{min-height:220px}
+.rv-card{border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;background:var(--card)}
+.rv-k{color:var(--dim);font-size:.82em;margin:0 0 .3rem;letter-spacing:.05em}
+.rv-t{margin:.1rem 0 .35rem;font-size:1.35em;line-height:1.35}
+.rv-m{color:var(--dim);font-size:.86em;margin:0 0 .7rem}
+.rv-q{margin:.2rem 0 .9rem;padding-left:1.1rem;font-size:.95em}
+.rv-q li{margin:.25rem 0}
+.rv-btns{display:flex;gap:.6rem}
+.rv-empty{border:1px dashed var(--line);border-radius:12px;padding:1.4rem;text-align:center;color:var(--dim)}
