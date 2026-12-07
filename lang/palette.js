@@ -1,0 +1,111 @@
+// 命令面板：⌘K / Ctrl+K 唤起，输入即搜（复用 search.json），↑↓ 选择，回车跳转。
+(() => {
+  const BASE = window.__BASE || "";
+  const FIXED = [
+    { t: "课程线总览", u: `${BASE}/t/`, k: "track" },
+    { t: "日语语法路径", u: `${BASE}/path/ja-grammar/`, k: "path" },
+    { t: "托业路径", u: `${BASE}/path/en-toeic/`, k: "path" },
+    { t: "雅思路径", u: `${BASE}/path/ielts/`, k: "path" },
+    { t: "今日复习", u: `${BASE}/review.html`, k: "review" },
+    { t: "随机练习", u: `${BASE}/practice.html`, k: "practice" },
+    { t: "学习统计", u: `${BASE}/stats.html`, k: "stats" },
+    { t: "总索引", u: `${BASE}/`, k: "home" },
+  ];
+
+  const wrap = document.createElement("div");
+  wrap.className = "cmdk";
+  wrap.hidden = true;
+  wrap.innerHTML = `<div class="cmdk-box" role="dialog" aria-modal="true" aria-label="命令面板">
+    <input id="cmdk-q" type="text" placeholder="搜课名、小节、正文关键词…（Esc 关闭）" autocomplete="off">
+    <ul id="cmdk-list" role="listbox"></ul>
+    <p class="cmdk-hint">↑↓ 选择 · Enter 打开 · Esc 关闭</p></div>`;
+  document.body.appendChild(wrap);
+
+  const input = wrap.querySelector("#cmdk-q");
+  const list = wrap.querySelector("#cmdk-list");
+  let docs = null;
+  let hits = [];
+  let cur = 0;
+
+  const norm = (s) => (s || "").toLowerCase();
+  const score = (d, q) => {
+    const t = norm(d.t), x = norm(d.x);
+    let s = 0;
+    if (t === q) s += 100;
+    if (t.includes(q)) s += 40;
+    if (norm(d.d).includes(q)) s += 8;
+    if (x.includes(q)) s += 6;
+    return s;
+  };
+
+  const load = () => {
+    if (!docs) {
+      docs = fetch(`${BASE}/search.json`).then((r) => r.json()).catch(() => []);
+    }
+    return docs;
+  };
+
+  const paint = (q) => {
+    hits = q ? [] : FIXED.slice();
+    if (q) {
+      const ql = norm(q);
+      hits = (docs || []).map((d) => ({ d, s: score(d, ql) }))
+        .filter((r) => r.s > 0)
+        .sort((a, b) => b.s - a.s)
+        .slice(0, 20)
+        .map((r) => ({ t: r.d.t, u: r.d.u || `${BASE}/${r.d.s}.html`, k: "lesson" }));
+    }
+    cur = 0;
+    list.innerHTML = hits.length
+      ? hits.map((h, i) => `<li role="option" class="${i === cur ? "on" : ""}" data-i="${i}"><span class="cmdk-k">${h.k}</span>${h.t}</li>`).join("")
+      : `<li class="cmdk-none">没有匹配结果</li>`;
+  };
+
+  const open = () => {
+    wrap.hidden = false;
+    input.value = "";
+    paint("");
+    input.focus();
+    load().then(() => paint(input.value));
+  };
+  const close = () => { wrap.hidden = true; };
+
+  const move = (d) => {
+    if (!hits.length) return;
+    cur = (cur + d + hits.length) % hits.length;
+    [...list.children].forEach((li, i) => li.classList.toggle("on", i === cur));
+    const el = list.children[cur];
+    if (el && el.scrollIntoView) el.scrollIntoView({ block: "nearest" });
+  };
+  const go = (i) => {
+    const h = hits[i];
+    if (h) { location.href = h.u; }
+  };
+
+  let timer = 0;
+  input.addEventListener("input", () => {
+    clearTimeout(timer);
+    const q = input.value.trim();
+    timer = setTimeout(() => {
+      load().then(() => paint(q));
+    }, 90);
+  });
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowDown") { e.preventDefault(); move(1); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); move(-1); }
+    else if (e.key === "Enter") { e.preventDefault(); go(cur); }
+    else if (e.key === "Escape") { e.preventDefault(); close(); }
+  });
+  list.addEventListener("click", (e) => {
+    const li = e.target.closest("li[data-i]");
+    if (li) go(+li.dataset.i);
+  });
+  wrap.addEventListener("click", (e) => { if (e.target === wrap) close(); });
+  document.addEventListener("keydown", (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") { e.preventDefault(); wrap.hidden ? open() : close(); }
+    else if (e.key === "Escape" && !wrap.hidden) close();
+  });
+  const btn = document.getElementById("cmdkopen");
+  if (btn) btn.addEventListener("click", open);
+  window.__cmdk = { open, close };
+})();
