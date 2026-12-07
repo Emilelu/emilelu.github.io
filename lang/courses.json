@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T18:33:55.047Z",
+ "generated": "2026-12-07T18:37:15.349Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 162,
   "tracks": 8,
   "units": 35,
-  "quizItems": 858,
+  "quizItems": 882,
   "brokenLinks": 0,
   "dupIds": 0,
   "missingFrontmatter": 17,
@@ -792,7 +792,7 @@
        "order": 1,
        "file": "日本語/02-语音/01. 声调.md",
        "est": null,
-       "quizItems": 0,
+       "quizItems": 8,
        "tags": []
       },
       {
@@ -801,7 +801,7 @@
        "order": 2,
        "file": "日本語/02-语音/02. 语调与音便.md",
        "est": null,
-       "quizItems": 0,
+       "quizItems": 8,
        "tags": []
       },
       {
@@ -810,7 +810,7 @@
        "order": 3,
        "file": "日本語/02-语音/03. 五十音与发音体系.md",
        "est": null,
-       "quizItems": 0,
+       "quizItems": 8,
        "tags": []
       },
       {
