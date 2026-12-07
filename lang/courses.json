@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T17:53:58.227Z",
+ "generated": "2026-12-07T18:14:44.356Z",
  "root": "10-语言学习",
  "totals": {
-  "pages": 154,
+  "pages": 155,
   "tracks": 8,
-  "units": 33,
-  "quizItems": 798,
+  "units": 34,
+  "quizItems": 802,
   "brokenLinks": 0,
   "dupIds": 0,
   "missingFrontmatter": 17,
@@ -898,6 +898,20 @@
        "file": "日本語/06-口语与敬语/02. 敬语与委婉.md",
        "est": null,
        "quizItems": 0,
+       "tags": []
+      }
+     ]
+    },
+    {
+     "id": "u-ja-video",
+     "lessons": [
+      {
+       "id": "ja-other-97",
+       "title": "视频笔记索引（昊子·自动整理）（2.0）",
+       "order": 97,
+       "file": "日本語/97. 视频笔记索引（自动生成）（2.0）.md",
+       "est": null,
+       "quizItems": 4,
        "tags": []
       }
      ]
