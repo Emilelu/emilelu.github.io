@@ -234,3 +234,6 @@ section.board em{color:var(--dim);font-style:normal;font-size:.8em}
 .tagbar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
 .tagchip{cursor:pointer;padding:5px 12px;border:1px solid var(--line,#d9d9d9);border-radius:999px;background:transparent;color:inherit;font-size:13px}
 .tagchip.on{background:var(--ink,#2f4a3f);color:var(--bg,#fff);border-color:transparent}
+/* 编辑本页：静态站的 CRUD 入口 */
+.edit { display:inline-block; margin-left:10px; color:var(--muted); text-decoration:none; border-bottom:1px dashed currentColor; }
+.edit:hover { color:var(--fg); }
