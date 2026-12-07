@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T18:29:01.341Z",
+ "generated": "2026-12-07T18:30:42.961Z",
  "root": "10-语言学习",
  "totals": {
-  "pages": 159,
+  "pages": 160,
   "tracks": 8,
   "units": 35,
-  "quizItems": 834,
+  "quizItems": 842,
   "brokenLinks": 0,
   "dupIds": 0,
   "missingFrontmatter": 17,
@@ -534,6 +534,15 @@
        "title": "01. 雅思听力：四部分与地图题（2.0）",
        "order": 1,
        "file": "IELTS/01. 雅思听力：四部分与地图题（2.0）.md",
+       "est": null,
+       "quizItems": 8,
+       "tags": []
+      },
+      {
+       "id": "il-02-02",
+       "title": "10. 雅思听力 Section 4：讲座结构与填空预判（2.0）",
+       "order": 15,
+       "file": "IELTS/10. 雅思听力 Section 4：讲座结构与填空预判（2.0）.md",
        "est": null,
        "quizItems": 8,
        "tags": []
