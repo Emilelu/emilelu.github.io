@@ -382,3 +382,12 @@ code b{font-weight:700;color:var(--fg);background:none}
 
 /* 编辑入口（页尾） */
 .editline{margin:1.6rem 0 0;text-align:right}
+
+/* 顶栏搜索按钮：手机上唯一能唤出检索的入口（桌面用 Ctrl/⌘+K） */
+.nav-search {
+  font: inherit; font-size: 0.85rem; line-height: 1;
+  padding: 0.32rem 0.6rem; margin-left: 0.35rem;
+  color: var(--fg); background: var(--bg2, transparent);
+  border: 1px solid var(--line); border-radius: 6px; cursor: pointer;
+}
+.nav-search:hover { border-color: var(--accent); color: var(--accent); }
