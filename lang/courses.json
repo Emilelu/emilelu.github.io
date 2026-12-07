@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T21:16:22.805Z",
+ "generated": "2026-12-07T21:23:04.323Z",
  "root": "10-语言学习",
  "totals": {
-  "pages": 162,
+  "pages": 163,
   "tracks": 8,
-  "units": 36,
-  "quizItems": 986,
+  "units": 37,
+  "quizItems": 994,
   "brokenLinks": 0,
   "dupIds": 0,
   "missingFrontmatter": 17,
@@ -1844,6 +1844,21 @@
        "order": 4,
        "file": "语言学通识/04. 社会语言学：敬语、方言与语体（2.0）.md",
        "est": 3,
+       "quizItems": 8,
+       "tags": [],
+       "archived": false
+      }
+     ]
+    },
+    {
+     "id": "u-ling-05",
+     "lessons": [
+      {
+       "id": "ln-06-01",
+       "title": "通 05. 语用学：言语行为、含义与礼貌（2.0）",
+       "order": 5,
+       "file": "语言学通识/05. 语用学：言语行为、含义与礼貌（2.0）.md",
+       "est": 5,
        "quizItems": 8,
        "tags": [],
        "archived": false
