@@ -34,7 +34,7 @@
         host.innerHTML = `<div class="rv-card">
 <p class="rv-k">今日已练 ${n} 题 · 题库 ${flat.length} 题</p>
 <p class="pt-q">${MD.inline(item.q)}</p>
-<p class="rv-m">来自 <a href="${item.url || BASE + "/" + item.slug + ".html"}">${item.title}</a></p>
+<p class="rv-m">来自 <a href="${item.url || BASE + "/l/" + item.slug + "/"}">${item.title}</a></p>
 <div class="rv-btns"><button class="btn" data-act="show">显示答案</button><button class="btn ghost" data-act="skip">换一题</button></div>
 <div class="pt-a" hidden><p>${MD.inline(item.a)}</p>
 <div class="rv-btns"><button class="btn" data-act="ok">记得</button><button class="btn ghost" data-act="no">不记得</button></div></div>

@@ -10,7 +10,7 @@
   const LADDER = [1, 3, 7, 16, 35];
   const KEY = "lpn.v1";
 
-  const empty = () => ({ v: 1, items: {}, streak: 0, lastDay: "", days: {} });
+  const empty = () => ({ v: 1, items: {}, streak: 0, lastDay: "", days: {}, pt: { n: 0 } });
 
   const dayOf = (ts) => new Date(ts).toISOString().slice(0, 10);
 
@@ -123,6 +123,8 @@
     if (!st.days || typeof st.days !== "object") { st.days = {}; changed = true; }
     if (typeof st.streak !== "number") { st.streak = 0; changed = true; }
     if (typeof st.lastDay !== "string") { st.lastDay = ""; changed = true; }
+    if (!st.pt || typeof st.pt !== "object") { st.pt = { n: 0 }; changed = true; }
+    if (typeof st.pt.n !== "number" || Number.isNaN(st.pt.n)) { st.pt.n = 0; changed = true; }
     if (st.v !== 1) { st.v = 1; changed = true; }
     if (changed) { try { store.setItem(KEY_, JSON.stringify(st)); } catch (e) {} }
     return st;
@@ -160,6 +162,7 @@
     for (const k of new Set([...Object.keys(da), ...Object.keys(db)])) out.days[k] = Math.max(da[k] || 0, db[k] || 0);
     out.streak = Math.max((a && a.streak) || 0, (b && b.streak) || 0);
     out.lastDay = ((a && a.lastDay) || "") > ((b && b.lastDay) || "") ? a.lastDay : (b && b.lastDay) || "";
+    out.pt = { n: ((a && a.pt && a.pt.n) || 0) + ((b && b.pt && b.pt.n) || 0) };
     out.v = 1; out.migrated = 1;
     return out;
   }
