@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T18:40:09.915Z",
+ "generated": "2026-12-07T18:42:23.278Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 162,
   "tracks": 8,
   "units": 35,
-  "quizItems": 906,
+  "quizItems": 930,
   "brokenLinks": 0,
   "dupIds": 0,
   "missingFrontmatter": 17,
@@ -942,7 +942,7 @@
        "order": 1,
        "file": "日本語/06-口语与敬语/01. 会話のコツ.md",
        "est": null,
-       "quizItems": 0,
+       "quizItems": 8,
        "tags": []
       },
       {
@@ -951,7 +951,7 @@
        "order": 2,
        "file": "日本語/06-口语与敬语/02. 敬语与委婉.md",
        "est": null,
-       "quizItems": 0,
+       "quizItems": 8,
        "tags": []
       }
      ]
@@ -1043,7 +1043,7 @@
        "order": 2,
        "file": "日本語/延伸深入·古日语与日语史/02. 词汇与文字史.md",
        "est": null,
-       "quizItems": 0,
+       "quizItems": 8,
        "tags": []
       }
      ]
