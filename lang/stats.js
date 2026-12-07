@@ -3,7 +3,7 @@
   const S = window.SRS;
   const BASE = window.__BASE || "";
   if (!S) return;
-  const load = () => { try { return JSON.parse(localStorage.getItem(S.KEY)) || S.empty(); } catch (e) { return S.empty(); } };
+  const load = () => S.load(localStorage);   // 统一走 SRS.load：做 id 迁移与结构规范化
   const st = load();
   const items = st.items || {};
   const DAY = 86400000;

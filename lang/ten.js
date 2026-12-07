@@ -4,9 +4,8 @@
   const BASE = window.__BASE || "";
   const host = document.getElementById("ten");
   if (!S || !host) return;
-  const load = () => { try { return JSON.parse(localStorage.getItem(S.KEY)) || S.empty(); } catch (e) { return S.empty(); } };
-  const save = (st) => { try { localStorage.setItem(S.KEY, JSON.stringify(st)); } catch (e) {} };
-  let state = load();
+  const save = (st) => S.save(localStorage, st);
+  let state = S.load(localStorage);   // 统一走 SRS.load：做 id 迁移与结构规范化
   const LIMIT = 600;
 
   fetch(BASE + "/units.json")
