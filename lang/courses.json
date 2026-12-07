@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T18:27:07.360Z",
+ "generated": "2026-12-07T18:29:01.341Z",
  "root": "10-语言学习",
  "totals": {
-  "pages": 158,
+  "pages": 159,
   "tracks": 8,
   "units": 35,
-  "quizItems": 826,
+  "quizItems": 834,
   "brokenLinks": 0,
   "dupIds": 0,
   "missingFrontmatter": 17,
@@ -585,6 +585,15 @@
        "title": "07. 雅思写作 Task 2 四篇范文与批注（2.0）",
        "order": 7,
        "file": "IELTS/07. 雅思写作 Task 2 四篇范文与批注（2.0）.md",
+       "est": null,
+       "quizItems": 8,
+       "tags": []
+      },
+      {
+       "id": "il-05-09",
+       "title": "09. 雅思写作 Task 2 四大类论点库（2.0）",
+       "order": 9,
+       "file": "IELTS/09. 雅思写作 Task 2 四大类论点库（2.0）.md",
        "est": null,
        "quizItems": 8,
        "tags": []
