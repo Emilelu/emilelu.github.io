@@ -25,6 +25,7 @@
   let docs = null;
   let hits = [];
   let cur = 0;
+  let lastFocus = null;
 
   const norm = (s) => (s || "").toLowerCase();
   const score = (d, q) => {
@@ -75,23 +76,32 @@
     }
     cur = 0;
     list.innerHTML = hits.length
-      ? hits.map((h, i) => `<li role="option" class="${i === cur ? "on" : ""}" data-i="${i}"><span class="cmdk-k">${h.k}</span>${h.t}</li>`).join("")
+      ? hits.map((h, i) => `<li role="option" id="cmdk-i${i}" aria-selected="${i === cur}" class="${i === cur ? "on" : ""}" data-i="${i}"><span class="cmdk-k">${h.k}</span>${h.t}</li>`).join("")
       : `<li class="cmdk-none">没有匹配结果</li>`;
   };
 
   const open = () => {
+    lastFocus = document.activeElement;
     wrap.hidden = false;
+    document.body.style.overflow = "hidden";
     input.value = "";
     paint("");
     input.focus();
     load().then(() => applyCounts()).then(() => paint(input.value));
   };
-  const close = () => { wrap.hidden = true; };
+  const close = () => {
+    wrap.hidden = true;
+    document.body.style.overflow = "";
+    if (lastFocus && lastFocus.focus) { try { lastFocus.focus(); } catch {} }
+    lastFocus = null;
+  };
 
   const move = (d) => {
     if (!hits.length) return;
     cur = (cur + d + hits.length) % hits.length;
-    [...list.children].forEach((li, i) => li.classList.toggle("on", i === cur));
+    [...list.children].forEach((li, i) => { li.classList.toggle("on", i === cur); li.setAttribute("aria-selected", String(i === cur)); });
+    const on = list.children[cur];
+    if (on && on.id) input.setAttribute("aria-activedescendant", on.id);
     const el = list.children[cur];
     if (el && el.scrollIntoView) el.scrollIntoView({ block: "nearest" });
   };

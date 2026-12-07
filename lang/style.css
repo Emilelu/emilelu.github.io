@@ -333,3 +333,10 @@ footer .ftools{opacity:.9}
 footer .fnote{color:var(--muted);font-size:12px}
 .routepaths{margin:6px 0 0;font-size:13px;color:var(--muted)}
 .routepaths a{color:var(--accent)}
+
+/* 键盘可见性：链接与按钮在键盘聚焦时给明确描边 */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+/* 跳转正文：默认藏起来，Tab 第一下才出现 */
+.skip{position:fixed;left:12px;top:-40px;z-index:99;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:8px 12px;text-decoration:none;transition:top .15s}
+.skip:focus{top:12px}
+@media (prefers-reduced-motion: reduce){*{animation-duration:.01ms !important;transition-duration:.01ms !important}}
