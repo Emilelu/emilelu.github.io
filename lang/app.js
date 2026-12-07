@@ -256,7 +256,8 @@ if ("serviceWorker" in navigator) {
 (() => {
   const head = document.querySelector("header.top");
   const side = document.querySelector(".shell > .side, .side");
-  if (!head || !side) return;
+  // 首页/资料/课程线这类页面侧栏是空的，不该给一个点了没反应的「目录」
+  if (!head || !side || !side.children.length) return;
   const btn = document.createElement("button");
   btn.className = "sidebtn";
   btn.type = "button";

@@ -80,6 +80,9 @@ a:hover { border-bottom-color: var(--accent); }
 #hits .hd { display: block; color: var(--dim); font-size: 12px; letter-spacing: .02em; }
 #hits .hs { display: block; color: var(--dim); font-size: 12.5px; line-height: 1.5; margin-top: 2px; }
 #hits .empty { margin: 0; padding: 12px 14px; color: var(--dim); font-size: 13px; }
+.topnav { display: flex; align-items: center; gap: 18px; }
+.topnav a { border-bottom: 0; color: var(--dim); font-size: 14px; }
+.topnav a:hover, .topnav a[aria-current="page"] { color: var(--fg); }
 .shell { display: grid; grid-template-columns: 268px minmax(0, 1fr) 236px; }
 main :is(h2, h3, h4) { scroll-margin-top: 68px; }
 
@@ -146,6 +149,12 @@ a.wl:hover { border-bottom-style: solid; }
 .hint { margin-top: 2em; font-size: 14.5px; }
 footer { margin-top: 4em; padding-top: 1em; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--dim); font-family: ui-sans-serif, system-ui, sans-serif; }
 .shell:not(:has(.tocrail)) { grid-template-columns: 268px minmax(0, 1fr); }
+/* 没有侧栏的页面（首页/资料/课程线/404）不该留一格空列；必须排在 tocrail 规则之后才生效 */
+.shell:not(:has(> .side)) { grid-template-columns: minmax(0, 1fr); }
+.shell:has(> .side:empty) { grid-template-columns: minmax(0, 1fr); }
+.side:empty { display: none; }
+/* 无侧栏页面：正文块居中，否则整页贴在左上角 */
+.shell:has(> .side:empty) > main { margin-inline: auto; }
 
 @media (max-width: 1180px) {
   .shell { grid-template-columns: 268px minmax(0, 1fr); }
@@ -343,7 +352,7 @@ footer .fnote{color:var(--muted);font-size:12px}
 /* 键盘可见性：链接与按钮在键盘聚焦时给明确描边 */
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
 /* 跳转正文：默认藏起来，Tab 第一下才出现 */
-.skip{position:fixed;left:12px;top:-40px;z-index:99;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:8px 12px;text-decoration:none;transition:top .15s}
+.skip{position:fixed;left:12px;top:-4em;z-index:99;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:8px 12px;text-decoration:none;transition:top .15s}
 .skip:focus{top:12px}
 @media (prefers-reduced-motion: reduce){*{animation-duration:.01ms !important;transition-duration:.01ms !important}}
 
