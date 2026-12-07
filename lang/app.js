@@ -258,3 +258,27 @@ if ("serviceWorker" in navigator) {
   addEventListener('resize', tick);
   tick();
 })();
+
+/* 深浅色切换：默认跟随系统，点一下切成显式主题并记住 */
+(() => {
+  const btn = document.getElementById("themetoggle");
+  const meta = document.getElementById("themecolor");
+  const apply = (t) => {
+    document.documentElement.dataset.theme = t;
+    if (meta) meta.setAttribute("content", t === "dark" ? "#16150f" : "#f6f1e7");
+    if (btn) btn.setAttribute("aria-pressed", String(t === "dark"));
+  };
+  const current = () =>
+    document.documentElement.dataset.theme ||
+    (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  const stored = (() => {
+    try { return localStorage.getItem("theme"); } catch { return null; }
+  })();
+  if (stored === "dark" || stored === "light") apply(stored);
+  else if (btn) btn.setAttribute("aria-pressed", String(current() === "dark"));
+  btn?.addEventListener("click", () => {
+    const next = current() === "dark" ? "light" : "dark";
+    apply(next);
+    try { localStorage.setItem("theme", next); } catch {}
+  });
+})();
