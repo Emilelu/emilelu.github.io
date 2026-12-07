@@ -63,5 +63,13 @@
       cells.push(`<span class="cell${n ? " on" : ""}" title="${d}：${n} 次">${n || ""}</span>`);
     }
     el("heat").innerHTML = cells.join("");
+
+    if (doneAll === 0) {
+      const hint = document.createElement("p");
+      hint.id = "emptyHint";
+      hint.className = "empty";
+      hint.innerHTML = '还没有任何进度。去 <a href="' + BASE + '/t/">课程线</a> 挑一条，或从 <a href="' + BASE + '/path/ja-grammar/">日语语法路径</a> 的第一课开始——读完点「完成」，这里就会长出数据。';
+      el("kpi").after(hint);
+    }
   }).catch((e) => { el("tracks").textContent = "统计加载失败：" + e; });
 })();

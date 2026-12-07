@@ -294,3 +294,21 @@ section.board em{color:var(--dim);font-style:normal;font-size:.8em}
 .cmdk-k{font-size:.72rem;color:var(--muted);border:1px solid var(--line);border-radius:.3rem;padding:.05rem .3rem}
 .cmdk-hint{margin:0;padding:.5rem .9rem;color:var(--muted);font-size:.78rem;border-top:1px solid var(--line)}
 .cmdk-none{padding:.8rem;color:var(--muted)}
+
+/* 窄屏（手机） */
+@media (max-width: 640px) {
+  header.top { flex-wrap: wrap; gap: .4rem .6rem; padding: 10px 14px; }
+  header.top .brand { font-size: 1rem; }
+  .topnav { order: 3; width: 100%; gap: .5rem; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .searchbox { flex: 1 1 10rem; }
+  .side { max-height: 32vh; font-size: .86rem; padding: 10px 14px; }
+  main { padding: 20px 14px 72px; }
+  .kpis { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .st-row { grid-template-columns: 1fr; gap: .25rem; }
+  .st-num { text-align: left; }
+  .heat { flex-wrap: wrap; }
+  .pager { grid-template-columns: 1fr; }
+  .cmdk-box { width: 94vw; }
+}
+
+.empty{border:1px dashed var(--line);border-radius:.6rem;padding:.9rem 1rem;color:var(--muted);background:var(--card)}
