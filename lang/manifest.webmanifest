@@ -1,6 +1,6 @@
 {
-  "name": "语言学日语笔记",
-  "short_name": "日语语法",
+  "name": "语言学习笔记",
+  "short_name": "语言笔记",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -8,6 +8,13 @@
   "theme_color": "#f6f1e7",
   "lang": "zh-CN",
   "icons": [
-    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
-  ]
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "description": "日语语法三十课、英语托业与雅思、语言学通识——笔记、自测与学习路径。",
+  "id": "./"
 }
