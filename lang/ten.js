@@ -16,6 +16,25 @@
       if (!units || !units.length) { host.innerHTML = '<div class="rv-empty"><p>还没有可组成单元的篇目：需要同时有「一页速查」和「自测」小节。</p></div>'; return; }
       let i = 0, done = 0, left = LIMIT, timer = null, phase = "read";
 
+      /* 兴趣标签：按标签过滤队列，对应「不感兴趣就分心」 */
+      const all = units;
+      const tagList = ["全部", ...new Set(all.flatMap((u) => u.tags || []))];
+      let activeTag = "全部";
+      if (tagList.length > 2) {
+        const bar = document.createElement("div");
+        bar.className = "tagbar";
+        bar.innerHTML = tagList.map((t) => `<button type="button" class="tagchip${t === "全部" ? " on" : ""}" data-tag="${t}">${t}</button>`).join("");
+        host.parentNode.insertBefore(bar, host);
+        bar.addEventListener("click", (e) => {
+          const b = e.target.closest("[data-tag]");
+          if (!b) return;
+          activeTag = b.dataset.tag;
+          bar.querySelectorAll(".tagchip").forEach((x) => x.classList.toggle("on", x.dataset.tag === activeTag));
+          units = activeTag === "全部" ? all : all.filter((u) => (u.tags || []).includes(activeTag));
+          i = 0; done = 0; phase = "read"; stop(); render();
+        });
+      }
+
       const stop = () => { if (timer) { clearInterval(timer); timer = null; } };
       const mmss = (s) => `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
 

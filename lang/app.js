@@ -212,3 +212,12 @@
     });
   }
 })();
+
+
+// 注册离线壳（PWA）：只在安全上下文且支持时注册，失败静默
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    const base = window.__BASE || "";
+    navigator.serviceWorker.register(base + "/sw.js", { scope: base + "/" }).catch(() => {});
+  });
+}

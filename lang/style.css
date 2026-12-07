@@ -205,3 +205,8 @@ section.board em{color:var(--dim);font-style:normal;font-size:.8em}
 .op-ans{margin:10px 0 0;font-size:14px}
 .op-ans summary{cursor:pointer;color:var(--muted,#666)}
 .op-ans p{margin:8px 0 0}
+
+/* 兴趣标签 */
+.tagbar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.tagchip{cursor:pointer;padding:5px 12px;border:1px solid var(--line,#d9d9d9);border-radius:999px;background:transparent;color:inherit;font-size:13px}
+.tagchip.on{background:var(--ink,#2f4a3f);color:var(--bg,#fff);border-color:transparent}
