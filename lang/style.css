@@ -10,6 +10,8 @@
   --bg2: #f4f1ea;
   --ink: #23201c;
   --surface: #fff;
+  --tip: #2f6f4f;
+  --warn: #9a4a2b;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -24,11 +26,13 @@
     --bg2: #211f18;
     --ink: #e8e3d9;
     --surface: #1d1b16;
+  --tip: #86c79b;
+  --warn: #e59a72;
   }
 }
 /* 手动切换：显式覆盖系统偏好 */
-html[data-theme="light"]{--bg:#fbfaf8;--fg:#23201c;--dim:#6f6a63;--line:#e3ded6;--accent:#8a5a2b;--card:#fff;--code:#f2efe9;--wl:#2f6f8f;--bg2:#f4f1ea;--ink:#23201c;--surface:#fff}
-html[data-theme="dark"]{--bg:#16150f;--fg:#e8e3d9;--dim:#9a948a;--line:#2c2a24;--accent:#d9a05b;--card:#1d1b16;--code:#221f19;--wl:#7fb6cf;--bg2:#211f18;--ink:#e8e3d9;--surface:#1d1b16}
+html[data-theme="light"]{--bg:#fbfaf8;--fg:#23201c;--dim:#6f6a63;--line:#e3ded6;--accent:#8a5a2b;--card:#fff;--code:#f2efe9;--wl:#2f6f8f;--bg2:#f4f1ea;--ink:#23201c;--surface:#fff;--tip:#2f6f4f;--warn:#9a4a2b}
+html[data-theme="dark"]{--bg:#16150f;--fg:#e8e3d9;--dim:#9a948a;--line:#2c2a24;--accent:#d9a05b;--card:#1d1b16;--code:#221f19;--wl:#7fb6cf;--bg2:#211f18;--ink:#e8e3d9;--surface:#1d1b16;--tip:#86c79b;--warn:#e59a72}
 .themebtn{display:inline-flex;align-items:center;gap:2px;margin-left:10px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);cursor:pointer;font-size:14px;line-height:1}
 .themebtn .ico-sun,.themebtn .ico-moon{opacity:.35}
 html[data-theme="dark"] .themebtn .ico-moon{opacity:1}
@@ -125,10 +129,10 @@ tbody tr:hover { background: color-mix(in srgb, var(--code) 60%, transparent); }
 blockquote { margin: 1.2em 0; padding: .2em 0 .2em 16px; border-left: 3px solid var(--line); color: var(--dim); }
 .callout { margin: 1.3em 0; padding: 12px 16px; background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 8px; }
 .callout .ct { margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: .05em; color: var(--accent); font-family: ui-sans-serif, system-ui, sans-serif; }
-.callout.tip { border-left-color: #3f8f5f; }
-.callout.tip .ct { color: #3f8f5f; }
-.callout.warning, .callout.danger { border-left-color: #b4553a; }
-.callout.warning .ct, .callout.danger .ct { color: #b4553a; }
+.callout.tip { border-left-color: var(--tip); }
+.callout.tip .ct { color: var(--tip); }
+.callout.warning, .callout.danger { border-left-color: var(--warn); }
+.callout.warning .ct, .callout.danger .ct { color: var(--warn); }
 a.wl { color: var(--wl); border-bottom-style: dotted; }
 a.wl:hover { border-bottom-style: solid; }
 .wl-missing { color: var(--dim); border-bottom: 1px dotted var(--dim); }
