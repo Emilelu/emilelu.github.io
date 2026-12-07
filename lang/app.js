@@ -18,7 +18,19 @@
     return loading;
   };
 
-  const norm = (s) => s.toLowerCase();
+const FOLD = {"連":"连","読":"读","読":"读","補":"补","動":"动","詞":"词","語":"语","學":"学","漢":"汉","體":"体","讀":"读","單":"单","習":"习","書":"书","點":"点","聲":"声","調":"调","節":"节","說":"说","話":"话","對":"对","現":"现","變":"变","個":"个","這":"这","來":"来","後":"后","時":"时","題":"题","範":"范","圍":"围","場":"场","傳":"传","統":"统","準":"准","備":"备","顔":"颜","歷":"历","遺":"遗","將":"将","們":"们"};
+const fold = (s) => String(s).replace(/[連読補動詞語學漢體讀單習書點聲調節說話對現變個這麼來後時題範圍場傳統準備顔歷遺將們]/g, (c) => FOLD[c] || c);
+  const norm = (s) => fold(s).toLowerCase();
+
+  // 极短 ASCII 查询（如 "UG"）按词边界匹配，避免 "language" 里的 "ug" 造成噪声
+  const shortAscii = (q) => /^[\x20-\x7e]{1,3}$/.test(q);
+  const esc = (q) => q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const hit = (str, q) => shortAscii(q) ? new RegExp(`(^|[^a-z0-9])${esc(q)}([^a-z0-9]|$)`).test(str) : str.includes(q);
+  const count = (str, q) => {
+    if (!shortAscii(q)) { let i = str.indexOf(q), n = 0; while (i >= 0 && n < 40) { n++; i = str.indexOf(q, i + q.length); } return n; }
+    const re = new RegExp(`(^|[^a-z0-9])${esc(q)}(?=[^a-z0-9]|$)`, "g");
+    return (str.match(re) || []).length;
+  };
 
   const score = (doc, q) => {
     const t = norm(doc.t);
@@ -26,12 +38,15 @@
     const x = norm(doc.x || "");
     let s = 0;
     if (t === q) s += 100;
-    if (t.includes(q)) s += 40;
-    if (d.includes(q)) s += 10;
-    let idx = x.indexOf(q), n = 0;
-    while (idx >= 0 && n < 40) { n++; idx = x.indexOf(q, idx + q.length); }
+    if (hit(t, q)) s += 40;
+    if (hit(d, q)) s += 10;
+    const n = Math.min(40, count(x, q));
+
+    // 索引/课表/路线这类导航页不该压过正文页：命中时统一降权
+    const META = /^(00|0\.[0-9])|总索引|索引？$|课表地图|学习路线|单元轴|规范与映射|覆盖矩阵|勘误表|核对表|需求原文|散料清单/;
+    const metaPenalty = (doc) => (META.test(norm(doc.t)) ? 0.55 : 1);
     if (n) s += 4 + Math.min(16, Math.round(4 * Math.log2(n + 1)));   // 词频对数加权，避免高频页并列
-    return s;
+    return Math.round(s * metaPenalty(doc));
   };
 
   const snippet = (doc, q) => {
