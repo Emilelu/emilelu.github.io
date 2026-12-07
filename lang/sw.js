@@ -2,7 +2,7 @@
 const V = "lang-v10";
 const CORE = [
   "./", "./index.html", "./style.css",
-  "./app.js", "./srs.js", "./palette.js", "./stats.js", "./review.js", "./practice.js",
+  "./app.js", "./srs.js", "./transfer.js", "./palette.js", "./stats.js", "./review.js", "./practice.js",
   "./search.json", "./units.json", "./practice.json", "./output.json", "./courses.json",
   "./t/", "./t/ja-grammar/", "./t/ja-classical/", "./t/ja-other/",
   "./t/en-toeic/", "./t/ielts/", "./t/ling/", "./t/meta/",

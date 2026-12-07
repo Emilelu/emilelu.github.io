@@ -29,6 +29,13 @@
 <p class="lede">完成度、连续天数、复习档位与逾期分布，全部从本机进度算，不上传。</p>
 <div id="today" class="today"></div>
 <div id="kpi" class="kpis"></div>
+<h2>跨设备</h2>
+<div id="tx" class="tx">
+<p class="lede">进度只存在这台设备的浏览器里。换设备时导出成文件，在另一台导入——按课合并、取较新的那份，不互相覆盖。</p>
+<p><button id="tx-exp" type="button">导出进度</button> <button id="tx-imp" type="button">导入并合并</button></p>
+<input id="tx-file" type="file" accept="application/json,.json" aria-label="选择进度备份文件" hidden>
+<p id="tx-tip" class="tx-tip" role="status" aria-live="polite"></p>
+</div>
 <h2>各课程线完成度</h2><div id="tracks" class="st"></div>
 <h2>复习档位分布</h2><div id="boxes" class="st"></div>
 <h2>逾期分布</h2><div id="overdue" class="st"></div>

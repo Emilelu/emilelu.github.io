@@ -391,3 +391,9 @@ code b{font-weight:700;color:var(--fg);background:none}
   border: 1px solid var(--line); border-radius: 6px; cursor: pointer;
 }
 .nav-search:hover { border-color: var(--accent); color: var(--accent); }
+
+/* 跨设备导入导出 */
+.tx p{max-width:44rem}
+.tx button{font:inherit;padding:.45rem .9rem;border:1px solid var(--line);border-radius:.5rem;background:var(--card);color:var(--fg);cursor:pointer}
+.tx button:hover{border-color:var(--accent);color:var(--accent)}
+.tx-tip{min-height:1.4em;color:var(--muted);font-size:.92rem}

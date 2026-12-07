@@ -127,7 +127,43 @@
     return st;
   }
 
+
+  /** 写回本地 */
+  function save(store, st) {
+    try { store.setItem(KEY, JSON.stringify(st)); } catch (e) {}
+    return st;
+  }
+
+  /** 合并两份进度（跨设备导入用）：同一课取“活动更晚”的那份，天数取较大值 */
+  function merge(a, b) {
+    const out = empty();
+    const A = (a && a.items) || {};
+    const B = (b && b.items) || {};
+    const slugs = new Set([...Object.keys(A), ...Object.keys(B)]);
+    for (const k of slugs) {
+      const x = A[k], y = B[k];
+      if (!y) { out.items[k] = { ...x }; continue; }
+      if (!x) { out.items[k] = { ...y }; continue; }
+      const newer = (y.last || 0) >= (x.last || 0) ? y : x;
+      const older = newer === y ? x : y;
+      out.items[k] = {
+        box: Math.max(x.box || 0, y.box || 0),
+        reps: (x.reps || 0) + (y.reps || 0),
+        lapses: Math.max(x.lapses || 0, y.lapses || 0),
+        last: Math.max(x.last || 0, y.last || 0),
+        next: newer.next || older.next || 0,
+        done: Math.max(x.done || 0, y.done || 0),
+      };
+    }
+    const da = (a && a.days) || {}, db = (b && b.days) || {};
+    for (const k of new Set([...Object.keys(da), ...Object.keys(db)])) out.days[k] = Math.max(da[k] || 0, db[k] || 0);
+    out.streak = Math.max((a && a.streak) || 0, (b && b.streak) || 0);
+    out.lastDay = ((a && a.lastDay) || "") > ((b && b.lastDay) || "") ? a.lastDay : (b && b.lastDay) || "";
+    out.v = 1; out.migrated = 1;
+    return out;
+  }
+
   const clone = (s) => JSON.parse(JSON.stringify(s));
 
-  return { KEY, LADDER, DAY, empty, load, review, markDone, due, nextLesson, stats, dayOf };
+  return { KEY, LADDER, DAY, empty, load, save, merge, review, markDone, due, nextLesson, stats, dayOf };
 });
