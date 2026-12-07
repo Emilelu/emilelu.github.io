@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T18:24:21.962Z",
+ "generated": "2026-12-07T18:27:07.360Z",
  "root": "10-语言学习",
  "totals": {
-  "pages": 156,
+  "pages": 158,
   "tracks": 8,
   "units": 35,
-  "quizItems": 810,
+  "quizItems": 826,
   "brokenLinks": 0,
   "dupIds": 0,
   "missingFrontmatter": 17,
@@ -579,6 +579,15 @@
        "est": null,
        "quizItems": 8,
        "tags": []
+      },
+      {
+       "id": "il-05-07",
+       "title": "07. 雅思写作 Task 2 四篇范文与批注（2.0）",
+       "order": 7,
+       "file": "IELTS/07. 雅思写作 Task 2 四篇范文与批注（2.0）.md",
+       "est": null,
+       "quizItems": 8,
+       "tags": []
       }
      ]
     },
@@ -590,6 +599,15 @@
        "title": "05. 雅思口语：三部分话术（2.0）",
        "order": 5,
        "file": "IELTS/05. 雅思口语：三部分话术（2.0）.md",
+       "est": null,
+       "quizItems": 8,
+       "tags": []
+      },
+      {
+       "id": "il-05-08",
+       "title": "08. 雅思口语 Part 2 十二张话题卡与脚本骨架（2.0）",
+       "order": 8,
+       "file": "IELTS/08. 雅思口语 Part 2 十二张话题卡与脚本骨架（2.0）.md",
        "est": null,
        "quizItems": 8,
        "tags": []
