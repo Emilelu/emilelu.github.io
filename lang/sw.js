@@ -1,6 +1,6 @@
 // 离线壳：静态资源 cache-first，页面与 JSON 下次打开先用缓存、后台更新
-const V = "lang-v8";
-const CORE = ["./", "./index.html", "./style.css", "./app.js", "./srs.js", "./palette.js", "./stats.js", "./review.js", "./practice.js", "./search.json", "./units.json", "./practice.json", "./output.json", "./courses.json", "./t/", "./t/ja-grammar/", "./t/ja-classical/", "./t/ja-other/", "./t/en-toeic/", "./t/en-ielts/", "./t/ling/", "./path/ja-grammar/", "./path/en-toeic/", "./path/ielts/", "./ja/", "./en/", "./ling/", "./stats.html", "./manifest.webmanifest", "./icon.svg"];
+const V = "lang-v9";
+const CORE = ["./", "./index.html", "./style.css", "./app.js", "./srs.js", "./palette.js", "./stats.js", "./review.js", "./practice.js", "./search.json", "./units.json", "./practice.json", "./output.json", "./courses.json", "./t/", "./t/ja-grammar/", "./t/ja-classical/", "./t/ja-other/", "./t/en-toeic/", "./t/ielts/", "./t/ling/", "./t/meta/", "./path/ja-grammar/", "./path/en-toeic/", "./path/ielts/", "./ja/", "./en/", "./ling/", "./lib/", "./stats.html", "./manifest.webmanifest", "./icon.svg"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(V).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()).catch(() => self.skipWaiting()));

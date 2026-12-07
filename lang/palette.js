@@ -5,6 +5,7 @@
     { t: "日语", u: `${BASE}/ja/`, k: "route", r: "ja" },
     { t: "英语", u: `${BASE}/en/`, k: "route", r: "en" },
     { t: "通识", u: `${BASE}/ling/`, k: "route", r: "ling" },
+    { t: "资料", u: `${BASE}/lib/`, k: "route", r: "lib" },
     { t: "2.0 与 1.0 对照表", u: `${BASE}/l/gm-00-03/`, k: "map" },
     { t: "首页", u: `${BASE}/`, k: "home" },
     { t: "今日复习 · 工具", u: `${BASE}/review.html`, k: "review" },
