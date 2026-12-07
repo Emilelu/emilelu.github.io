@@ -2,6 +2,7 @@
   --bg: #fbfaf8;
   --fg: #23201c;
   --dim: #6f6a63;
+  --muted: #6f6a63;
   --line: #e3ded6;
   --accent: #8a5a2b;
   --card: #fff;
@@ -18,6 +19,7 @@
     --bg: #16150f;
     --fg: #e8e3d9;
     --dim: #9a948a;
+    --muted: #9a948a;
     --line: #2c2a24;
     --accent: #d9a05b;
     --card: #1d1b16;
@@ -377,3 +379,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 }
 
 code b{font-weight:700;color:var(--fg);background:none}
+
+/* 编辑入口（页尾） */
+.editline{margin:1.6rem 0 0;text-align:right}
