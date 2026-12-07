@@ -2,9 +2,9 @@
 (() => {
   const BASE = window.__BASE || "";
   const FIXED = [
-    { t: "日语（87 页）", u: `${BASE}/ja/`, k: "route" },
-    { t: "英语（53 页）", u: `${BASE}/en/`, k: "route" },
-    { t: "通识（5 页）", u: `${BASE}/ling/`, k: "route" },
+    { t: "日语", u: `${BASE}/ja/`, k: "route", r: "ja" },
+    { t: "英语", u: `${BASE}/en/`, k: "route", r: "en" },
+    { t: "通识", u: `${BASE}/ling/`, k: "route", r: "ling" },
     { t: "2.0 与 1.0 对照表", u: `${BASE}/l/gm-00-03/`, k: "map" },
     { t: "首页", u: `${BASE}/`, k: "home" },
     { t: "今日复习 · 工具", u: `${BASE}/review.html`, k: "review" },
@@ -44,6 +44,25 @@
     return docs;
   };
 
+
+  // 路线页数从 courses.json 现算，避免写死后与实际课数脱节
+  const ROUTE_TRACKS = { ja: ["ja-grammar", "ja-classical", "ja-other"], en: ["en-toeic", "en-ielts"], ling: ["ling"] };
+  const NAMES = { ja: "日语", en: "英语", ling: "通识" };
+  let counted = false;
+  const applyCounts = () => {
+    if (counted) return Promise.resolve();
+    counted = true;
+    return fetch(`${BASE}/courses.json`).then((r) => r.json()).then((c) => {
+      const per = {};
+      for (const t of c.tracks) per[t.id] = t.units.reduce((n, u) => n + u.lessons.length, 0);
+      for (const f of FIXED) {
+        if (!f.r) continue;
+        const n = (ROUTE_TRACKS[f.r] || []).reduce((k, id) => k + (per[id] || 0), 0);
+        if (n) f.t = `${NAMES[f.r]}（${n} 页）`;
+      }
+    }).catch(() => {});
+  };
+
   const paint = (q) => {
     hits = q ? [] : FIXED.slice();
     if (q) {
@@ -65,7 +84,7 @@
     input.value = "";
     paint("");
     input.focus();
-    load().then(() => paint(input.value));
+    load().then(() => applyCounts()).then(() => paint(input.value));
   };
   const close = () => { wrap.hidden = true; };
 
