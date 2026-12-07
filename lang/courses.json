@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T18:42:23.278Z",
+ "generated": "2026-12-07T18:45:55.391Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 162,
   "tracks": 8,
   "units": 35,
-  "quizItems": 930,
+  "quizItems": 986,
   "brokenLinks": 0,
   "dupIds": 0,
   "missingFrontmatter": 17,
@@ -97,7 +97,7 @@
        "order": 2,
        "file": "English/02. 英语语法弱点.md",
        "est": null,
-       "quizItems": 0,
+       "quizItems": 8,
        "tags": []
       },
       {
@@ -106,7 +106,7 @@
        "order": 3,
        "file": "English/03. 托业与雅思备考路线.md",
        "est": null,
-       "quizItems": 0,
+       "quizItems": 8,
        "tags": []
       },
       {
@@ -919,7 +919,7 @@
        "order": 3,
        "file": "日本語/05-学习法与翻译/03. 翻译观.md",
        "est": null,
-       "quizItems": 0,
+       "quizItems": 8,
        "tags": []
       }
      ]
@@ -1504,7 +1504,7 @@
        "order": null,
        "file": "日本語/01-语法/延伸深入·日语语法合集/02. 名词与名词化.md",
        "est": null,
-       "quizItems": 0,
+       "quizItems": 8,
        "tags": []
       },
       {
@@ -1558,7 +1558,7 @@
        "order": null,
        "file": "日本語/01-语法/延伸深入·日语语法合集/05. 情态·敬语·文体.md",
        "est": null,
-       "quizItems": 0,
+       "quizItems": 8,
        "tags": []
       },
       {
@@ -1576,7 +1576,7 @@
        "order": null,
        "file": "日本語/01-语法/延伸深入·日语语法合集/06. 谓语结构·文体.md",
        "est": null,
-       "quizItems": 0,
+       "quizItems": 8,
        "tags": []
       },
       {
@@ -1594,7 +1594,7 @@
        "order": null,
        "file": "日本語/01-语法/延伸深入·日语语法合集/07. 语法体系总论.md",
        "est": null,
-       "quizItems": 0,
+       "quizItems": 8,
        "tags": []
       },
       {
