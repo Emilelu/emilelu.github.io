@@ -193,3 +193,15 @@ section.board em{color:var(--dim);font-style:normal;font-size:.8em}
 }
 .side details.cur-branch > summary { color: var(--fg); font-weight: 600; }
 .side details.cur-branch > summary::-webkit-details-marker { color: var(--accent, #c0392b); }
+
+/* 造句输出 */
+.op-bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0 18px}
+.op-bar select{max-width:min(520px,90vw);padding:6px 8px;border:1px solid var(--line,#d9d9d9);border-radius:6px;background:var(--bg,#fff);color:inherit}
+.op-bar button{cursor:pointer;padding:6px 12px;border:1px solid var(--line,#d9d9d9);border-radius:6px;background:var(--bg2,#f6f6f6);color:inherit}
+.op-card{border:1px solid var(--line,#e2e2e2);border-radius:10px;padding:14px 16px;margin:0 0 14px;background:var(--bg2,#fafafa)}
+.op-kind{font-size:12px;letter-spacing:.08em;color:var(--muted,#888);margin-bottom:6px}
+.op-prompt{margin:0 0 10px;line-height:1.75}
+.op-ta{width:100%;box-sizing:border-box;padding:10px;border:1px solid var(--line,#d9d9d9);border-radius:8px;font:inherit;line-height:1.7;resize:vertical;background:var(--bg,#fff);color:inherit}
+.op-ans{margin:10px 0 0;font-size:14px}
+.op-ans summary{cursor:pointer;color:var(--muted,#666)}
+.op-ans p{margin:8px 0 0}
