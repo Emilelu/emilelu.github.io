@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T21:44:37.624Z",
+ "generated": "2026-12-07T21:48:14.622Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 163,
@@ -1005,26 +1005,6 @@
        "file": "日本語/延伸深入·古日语与日语史/00. 古日语总索引.md",
        "est": 3,
        "quizItems": 0,
-       "tags": [],
-       "archived": false
-      },
-      {
-       "id": "legacy-0d6c73",
-       "title": "01. 语法形态史",
-       "order": 1,
-       "file": "日本語/延伸深入·古日语与日语史/01. 语法形态史.md",
-       "est": 7,
-       "quizItems": 5,
-       "tags": [],
-       "archived": false
-      },
-      {
-       "id": "legacy-299716",
-       "title": "02. 词汇与文字史",
-       "order": 2,
-       "file": "日本語/延伸深入·古日语与日语史/02. 词汇与文字史.md",
-       "est": 3,
-       "quizItems": 8,
        "tags": [],
        "archived": false
       },

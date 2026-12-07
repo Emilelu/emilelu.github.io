@@ -59,7 +59,7 @@
         ol.appendChild(li);
       }
       sec.appendChild(ol);
-      h.textContent = (u.title || unitLabel(u.id)) + " · 已读 " + uDone + " / " + u.lessons.length;
+      h.textContent = (u.title || unitLabel(u.id)) + " · 已读 " + uDone + " / " + u.lessons.filter((l) => !l.archived).length;
       box.appendChild(sec);
     }
     const pct = total ? Math.round((done / total) * 100) : 0;
