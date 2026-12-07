@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /l/legacy
+Sitemap: https://emilelu.github.io/lang/sitemap.xml
