@@ -252,3 +252,12 @@ section.board em{color:var(--dim);font-style:normal;font-size:.8em}
 /* 编辑本页：静态站的 CRUD 入口 */
 .edit { display:inline-block; margin-left:10px; color:var(--muted); text-decoration:none; border-bottom:1px dashed currentColor; }
 .edit:hover { color:var(--fg); }
+
+/* 课程线索引（构建产物） */
+.tracklist{list-style:none;padding:0;display:grid;gap:.6rem}
+.tracklist li{display:flex;justify-content:space-between;gap:1rem;padding:.7rem .9rem;border:1px solid var(--line);border-radius:.6rem;background:var(--card)}
+.tracklist .n{color:var(--muted);font-size:.9rem;white-space:nowrap}
+.unit{margin:1.6rem 0}
+.lessonlist{padding-left:1.4rem}
+.lessonlist li{margin:.35rem 0}
+.lessonlist .meta{color:var(--muted);font-size:.85rem;margin-left:.5rem}
