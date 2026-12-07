@@ -34,14 +34,14 @@
       const sec = document.createElement("section");
       sec.className = "unit";
       const h = document.createElement("h2");
-      h.textContent = u.title || u.id;
+      let uDone = 0;
       sec.appendChild(h);
       const ol = document.createElement("ol");
       ol.className = "lessonlist";
       for (const l of u.lessons) {
         total++;
         const isDone = !!(st.items[l.id] && st.items[l.id].done);
-        if (isDone) done++; else if (!firstUndone) firstUndone = l;
+        if (isDone) { done++; uDone++; } else if (!firstUndone) firstUndone = l;
         const li = document.createElement("li");
         const a = document.createElement("a");
         a.href = BASE + "/l/" + l.id + "/";
@@ -55,11 +55,14 @@
         ol.appendChild(li);
       }
       sec.appendChild(ol);
+      h.textContent = (u.title || u.id) + " · 已读 " + uDone + " / " + u.lessons.length;
       box.appendChild(sec);
     }
     const pct = total ? Math.round((done / total) * 100) : 0;
     bar.style.width = pct + "%";
-    document.getElementById("ptext").textContent = done + " / " + total + " 课（" + pct + "%）";
+    document.getElementById("ptext").textContent = done
+      ? done + " / " + total + " 课（" + pct + "%）"
+      : "还没有进度——从第 1 课开始，读完点课页顶部的「标记读完」";
     if (firstUndone) { next.href = BASE + "/l/" + firstUndone.id + "/"; next.textContent = "继续：" + firstUndone.title; next.hidden = false; }
     else { next.hidden = true; document.getElementById("ptext").textContent = "这条线已全部读完 🎉"; }
   }).catch((e) => { box.textContent = "加载失败：" + e; });
