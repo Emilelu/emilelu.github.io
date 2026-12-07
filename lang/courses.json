@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T18:37:15.349Z",
+ "generated": "2026-12-07T18:40:09.915Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 162,
   "tracks": 8,
   "units": 35,
-  "quizItems": 882,
+  "quizItems": 906,
   "brokenLinks": 0,
   "dupIds": 0,
   "missingFrontmatter": 17,
@@ -819,7 +819,7 @@
        "order": 4,
        "file": "日本語/02-语音/04. 读法与语感.md",
        "est": null,
-       "quizItems": 0,
+       "quizItems": 8,
        "tags": []
       },
       {
@@ -828,7 +828,7 @@
        "order": 5,
        "file": "日本語/02-语音/05. 音拍与音节方言.md",
        "est": null,
-       "quizItems": 0,
+       "quizItems": 8,
        "tags": []
       },
       {
@@ -860,7 +860,7 @@
        "order": 1,
        "file": "日本語/03-写作/01. 基础.md",
        "est": null,
-       "quizItems": 0,
+       "quizItems": 8,
        "tags": []
       },
       {
