@@ -28,14 +28,9 @@
     if (t === q) s += 100;
     if (t.includes(q)) s += 40;
     if (d.includes(q)) s += 10;
-    let idx = x.indexOf(q);
-    if (idx >= 0) {
-      s += 5;
-      // 出现次数加成（最多 5 次）
-      let n = 1;
-      while (n < 5 && (idx = x.indexOf(q, idx + q.length)) >= 0) n++;
-      s += n;
-    }
+    let idx = x.indexOf(q), n = 0;
+    while (idx >= 0 && n < 40) { n++; idx = x.indexOf(q, idx + q.length); }
+    if (n) s += 4 + Math.min(16, Math.round(4 * Math.log2(n + 1)));   // 词频对数加权，避免高频页并列
     return s;
   };
 
