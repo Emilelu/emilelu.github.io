@@ -141,7 +141,7 @@ const fold = (s) => String(s).replace(/[連読補動詞語學漢體讀單習書�
 
   // 侧栏：展开当前页所在目录并高亮
   const curPath = decodeURIComponent(location.pathname);
-  document.querySelectorAll("nav.side a.pg").forEach((a) => {
+  document.querySelectorAll("nav.side a.navlink, nav.side a.pg").forEach((a) => {
     let ap = "";
     try { ap = decodeURIComponent(new URL(a.href, location.origin).pathname); } catch (e) {}
     if (!ap || ap !== curPath) return;
