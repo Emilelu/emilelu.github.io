@@ -86,7 +86,7 @@ const S = window.SRS;
         host.innerHTML = `<div class="rv-card">
 <p class="rv-k">单元 ${done + 1} / ${units.length} · 剩余 <span class="ten-clock">${mmss(Math.max(0, left))}</span>${shown ? "" : " · 先读速查"}</p>
 <h2 class="rv-t"><a href="${u.url || BASE + "/l/" + u.id + "/"}">${u.title}</a></h2>
-<div class="ten-quick">${fmtQuick(u.quick)}</div>
+<div class="ten-quick">${(window.MD ? MD.quick : fmtQuick)(u.quick)}</div>
 <div class="ten-q"><strong>自测</strong>　${u.q}</div>
 ${shown ? `<div class="pt-a"><p>${u.a}</p><div class="rv-btns"><button class="btn" data-act="ok">记得</button><button class="btn ghost" data-act="no">不记得</button></div></div>`
         : `<div class="rv-btns"><button class="btn" data-act="show">开始答题</button><button class="btn ghost" data-act="skip">跳过</button></div>`}

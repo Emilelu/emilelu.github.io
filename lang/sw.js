@@ -1,8 +1,9 @@
 // 离线壳：导航请求网络优先（失败回缓存页，再失败回首页/404），其余请求缓存优先、后台更新。
-const V = "lang-v11";
+const V = "lang-v14";
 const CORE = [
   "./", "./index.html", "./style.css",
-  "./app.js", "./srs.js", "./transfer.js", "./palette.js", "./stats.js", "./review.js", "./practice.js",
+  "./app.js", "./srs.js",
+  "./md.js", "./transfer.js", "./palette.js", "./stats.js", "./review.js", "./practice.js",
   "./search.json", "./units.json", "./practice.json", "./output.json", "./courses.json",
   "./t/", "./t/ja-grammar/", "./t/ja-classical/", "./t/ja-other/",
   "./t/en-toeic/", "./t/ielts/", "./t/ling/", "./t/meta/",
