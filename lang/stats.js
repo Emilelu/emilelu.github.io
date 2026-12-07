@@ -7,6 +7,8 @@
   const st = load();
   const items = st.items || {};
   const DAY = 86400000;
+  const LABELS = { "ja-grammar": "日语 2.0 语法", "ja-classical": "古日语（延伸）", "ja-other": "日语其他",
+    "en-toeic": "英语·托业", ielts: "英语·雅思", ling: "语言学通识" };
 
   const el = (id) => document.getElementById(id);
   const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
@@ -27,7 +29,7 @@
     }
     const max = Math.max(1, ...rows.map((r) => r.n));
     el("tracks").innerHTML = rows.map((r) => `
-      <div class="st-row"><a class="st-name" href="${BASE}/path/${r.id}/">${r.id}</a>
+      <div class="st-row"><a class="st-name" href="${BASE}/path/${r.id}/">${LABELS[r.id] || r.id}</a>
       <div class="st-bar"><i style="width:${r.p}%"></i></div>
       <span class="st-num">${r.d}/${r.n}</span></div>`).join("");
 
@@ -63,6 +65,18 @@
       cells.push(`<span class="cell${n ? " on" : ""}" title="${d}：${n} 次">${n || ""}</span>`);
     }
     el("heat").innerHTML = cells.join("");
+
+
+    // 今天该做什么：有到期先复习，否则接着上一课的下一课
+    fetch(BASE + "/order.json").then((r) => r.json()).catch(() => []).then((order) => {
+      const nextOne = order.find((o) => !(items[o.slug] && items[o.slug].done));
+      const cont = nextOne
+        ? `<a class="cta" href="${nextOne.href || BASE + "/l/" + nextOne.slug + "/"}">继续：${nextOne.title}</a>`
+        : `<span class="cta done">全部读完了 🎉</span>`;
+      el("today").innerHTML = dueCount
+        ? `<b>今天先复习 ${dueCount} 课</b><a class="cta" href="${BASE}/review.html">开始复习（${dueCount}）</a><span class="today-alt">${cont}</span>`
+        : `<b>今天没有到期的复习</b>${cont}`;
+    });
 
     if (doneAll === 0) {
       const hint = document.createElement("p");

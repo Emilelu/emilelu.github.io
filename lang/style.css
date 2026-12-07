@@ -352,3 +352,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   .side{display:none}
   body.side-open .side{display:block;max-height:60vh;overflow:auto}
 }
+
+/* 统计页顶部：今天该做什么 */
+.today{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:18px 0 22px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px}
+.today b{font-size:15px}
+.today .cta{display:inline-flex;align-items:center;padding:7px 14px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-size:14px}
+.today .cta.done{background:transparent;color:var(--dim);border:1px dashed var(--line)}
+.today .today-alt{display:inline-flex;align-items:center;gap:8px;color:var(--dim);font-size:14px}
+.today .today-alt .cta{background:transparent;color:var(--fg);border:1px solid var(--line)}
