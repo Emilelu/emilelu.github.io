@@ -375,3 +375,5 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   details { display: block; }
   details[open] summary::after { content: ""; }
 }
+
+code b{font-weight:700;color:var(--fg);background:none}
