@@ -12,13 +12,14 @@
   const midnight = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d.getTime(); };
   const reviewedToday = () => Object.values(state.items || {}).filter((i) => (i.last || 0) >= midnight()).length;
 
-  fetch(BASE + "/order.json")
+  fetch(BASE + "/units.json")
     .then((r) => r.json())
     .catch(() => [])
-    .then((order) => {
-      const titles = new Map(order.map((o) => [o.slug, o.title.replace(/\.md$/, "")]));
+    .then((units) => {
+      const meta = new Map(units.map((u) => [u.id, { title: u.title, url: u.url }]));
+      const titles = new Map([...meta].map(([k, v]) => [k, v.title]));
       const queue = S.due(state)
-        .filter((d) => titles.has(d.slug))
+        .filter((d) => meta.has(d.slug))
         .sort((a, b) => b.overdueDays - a.overdueDays);
       const left = Math.max(0, CAP - reviewedToday());
       const batch = queue.slice(0, left);
@@ -35,7 +36,7 @@
         const it = state.items[cur.slug] || {};
         host.innerHTML = `<div class="rv-card">
 <p class="rv-k">${pos + 1} / ${batch.length}${queue.length > batch.length ? `　（今天还剩 ${queue.length - batch.length} 课明天看）` : ""}</p>
-<h2 class="rv-t"><a href="${BASE}/${cur.slug}.html">${titles.get(cur.slug)}</a></h2>
+<h2 class="rv-t"><a href="${meta.get(cur.slug).url}">${titles.get(cur.slug)}</a></h2>
 <p class="rv-m">逾期 ${cur.overdueDays} 天 · 第 ${(it.box || 0) + 1} 档${it.done ? " · 上次 " + new Date(it.last || it.done).toLocaleDateString("zh-CN") : ""}</p>
 <ol class="rv-q">
 <li>这一课的核心判断，你能用一句话说出来吗？</li>

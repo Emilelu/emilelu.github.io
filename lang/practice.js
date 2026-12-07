@@ -19,7 +19,7 @@
     .catch(() => [])
     .then((pool) => {
       const flat = [];
-      for (const doc of pool) for (const it of doc.items) flat.push({ slug: doc.slug, title: doc.title, q: it.q, a: it.a });
+      for (const doc of pool) for (const it of doc.items) flat.push({ slug: doc.id || doc.slug, title: doc.title, url: doc.url, q: it.q, a: it.a });
       if (!flat.length) { host.innerHTML = '<div class="rv-empty"><p>题库还空着：目前只有带「自测」小节的篇目会进池。</p></div>'; return; }
 
       let queue = [];
@@ -34,7 +34,7 @@
         host.innerHTML = `<div class="rv-card">
 <p class="rv-k">今日已练 ${n} 题 · 题库 ${flat.length} 题</p>
 <p class="pt-q">${item.q}</p>
-<p class="rv-m">来自 <a href="${BASE}/${item.slug}.html">${item.title}</a></p>
+<p class="rv-m">来自 <a href="${item.url || BASE + "/" + item.slug + ".html"}">${item.title}</a></p>
 <div class="rv-btns"><button class="btn" data-act="show">显示答案</button><button class="btn ghost" data-act="skip">换一题</button></div>
 <div class="pt-a" hidden><p>${item.a}</p>
 <div class="rv-btns"><button class="btn" data-act="ok">记得</button><button class="btn ghost" data-act="no">不记得</button></div></div>
