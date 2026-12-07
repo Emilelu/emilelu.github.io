@@ -93,6 +93,24 @@
     try { st = JSON.parse(store.getItem(KEY_)) || empty(); } catch (e) { st = empty(); }
     const map = (typeof self !== "undefined" && self.__IDMIG) || {};
     let changed = false;
+    // 形状规范化：更早的版本可能没有 items（只有 done 映射），或字段残缺
+    if (!st || typeof st !== "object") st = empty();
+    if (!st.items || typeof st.items !== "object") { st.items = {}; changed = true; }
+    if (st.done && typeof st.done === "object") {
+      for (const k of Object.keys(st.done)) {
+        const it = st.items[k] || {};
+        if (!(typeof it.done === "number" && it.done > 0)) it.done = st.done[k];
+        st.items[k] = it; changed = true;
+      }
+      delete st.done;
+    }
+    for (const k of Object.keys(st.items)) {
+      const it = (st.items[k] && typeof st.items[k] === "object") ? st.items[k] : {};
+      for (const f of ["box", "reps", "lapses", "last", "next"]) {
+        if (typeof it[f] !== "number" || Number.isNaN(it[f])) { it[f] = 0; changed = true; }
+      }
+      st.items[k] = it;
+    }
     if (!st.migrated) {
       for (const o of Object.keys(map)) {
         const n = map[o];
@@ -101,6 +119,10 @@
       st.migrated = 1;
       changed = true;
     }
+    if (!st.days || typeof st.days !== "object") { st.days = {}; changed = true; }
+    if (typeof st.streak !== "number") { st.streak = 0; changed = true; }
+    if (typeof st.lastDay !== "string") { st.lastDay = ""; changed = true; }
+    if (st.v !== 1) { st.v = 1; changed = true; }
     if (changed) { try { store.setItem(KEY_, JSON.stringify(st)); } catch (e) {} }
     return st;
   }
