@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T19:22:52.145Z",
+ "generated": "2026-12-07T19:29:30.207Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 162,
@@ -670,17 +670,22 @@
    "id": "ja-other",
    "units": [
     {
-     "id": "u-01-语法",
+     "id": "u-ja-index",
      "lessons": [
       {
-       "id": "ot-02-03",
-       "title": "学习路线：10 周读完三十课",
+       "id": "ot-01-01",
+       "title": "日语 · 总索引",
        "order": 0,
-       "file": "日本語/01-语法/00.2 学习路线（10 周）.md",
+       "file": "日本語/00. 日语总索引.md",
        "est": null,
        "quizItems": 0,
        "tags": []
-      },
+      }
+     ]
+    },
+    {
+     "id": "u-01-语法",
+     "lessons": [
       {
        "id": "ot-02-01",
        "title": "语法 · 总索引",
@@ -695,6 +700,15 @@
        "title": "语法课表地图：2.0 三十课 → 库内覆盖",
        "order": 0,
        "file": "日本語/01-语法/00.1 语法课表地图（2.0 三十课）.md",
+       "est": null,
+       "quizItems": 0,
+       "tags": []
+      },
+      {
+       "id": "ot-02-03",
+       "title": "学习路线：10 周读完三十课",
+       "order": 0,
+       "file": "日本語/01-语法/00.2 学习路线（10 周）.md",
        "est": null,
        "quizItems": 0,
        "tags": []
@@ -957,20 +971,6 @@
      ]
     },
     {
-     "id": "u-ja-index",
-     "lessons": [
-      {
-       "id": "ot-01-01",
-       "title": "日语 · 总索引",
-       "order": 0,
-       "file": "日本語/00. 日语总索引.md",
-       "est": null,
-       "quizItems": 0,
-       "tags": []
-      }
-     ]
-    },
-    {
      "id": "u-ja-video",
      "lessons": [
       {
@@ -1111,21 +1111,21 @@
        "tags": []
       },
       {
-       "id": "gm-01-06",
-       "title": "05. 三十课全覆盖核对表（2.0 对课表）",
-       "order": 5,
-       "file": "日本語/01-语法/10-2.0配套笔记/05. 三十课全覆盖核对表.md",
-       "est": null,
-       "quizItems": 0,
-       "tags": []
-      },
-      {
        "id": "gm-01-07",
        "title": "05. 动词形态与分类（2.0 配套笔记）",
        "order": 5,
        "file": "日本語/01-语法/10-2.0配套笔记/05. 动词形态与分类.md",
        "est": null,
        "quizItems": 6,
+       "tags": []
+      },
+      {
+       "id": "gm-01-06",
+       "title": "05. 三十课全覆盖核对表（2.0 对课表）",
+       "order": 5,
+       "file": "日本語/01-语法/10-2.0配套笔记/05. 三十课全覆盖核对表.md",
+       "est": null,
+       "quizItems": 0,
        "tags": []
       },
       {
@@ -1449,19 +1449,19 @@
      "id": "u-legacy",
      "lessons": [
       {
-       "id": "ja-legacy-00-因为你会-总索引",
-       "title": "00. 因为你会·总索引",
+       "id": "ja-legacy-00-日语语法-总索引",
+       "title": "00. 日语语法·总索引",
        "order": null,
-       "file": "日本語/01-语法/延伸深入·因为你会/00. 因为你会·总索引.md",
+       "file": "日本語/01-语法/延伸深入·日语语法合集/00. 日语语法·总索引.md",
        "est": null,
        "quizItems": 0,
        "tags": []
       },
       {
-       "id": "ja-legacy-00-日语语法-总索引",
-       "title": "00. 日语语法·总索引",
+       "id": "ja-legacy-00-因为你会-总索引",
+       "title": "00. 因为你会·总索引",
        "order": null,
-       "file": "日本語/01-语法/延伸深入·日语语法合集/00. 日语语法·总索引.md",
+       "file": "日本語/01-语法/延伸深入·因为你会/00. 因为你会·总索引.md",
        "est": null,
        "quizItems": 0,
        "tags": []
@@ -1485,21 +1485,21 @@
        "tags": []
       },
       {
-       "id": "ja-legacy-02-助词",
-       "title": "02. 助词",
-       "order": null,
-       "file": "日本語/01-语法/延伸深入·因为你会/02. 助词.md",
-       "est": null,
-       "quizItems": 3,
-       "tags": []
-      },
-      {
        "id": "ja-legacy-02-名词与名词化",
        "title": "02. 名词与名词化",
        "order": null,
        "file": "日本語/01-语法/延伸深入·日语语法合集/02. 名词与名词化.md",
        "est": null,
        "quizItems": 8,
+       "tags": []
+      },
+      {
+       "id": "ja-legacy-02-助词",
+       "title": "02. 助词",
+       "order": null,
+       "file": "日本語/01-语法/延伸深入·因为你会/02. 助词.md",
+       "est": null,
+       "quizItems": 3,
        "tags": []
       },
       {
