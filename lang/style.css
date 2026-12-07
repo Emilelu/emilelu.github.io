@@ -172,3 +172,9 @@ section.board em{color:var(--dim);font-style:normal;font-size:.8em}
 .pt-q{font-size:1.06em;line-height:1.6;margin:.2rem 0 .5rem;white-space:pre-wrap}
 .pt-a{margin-top:.4rem;padding-top:.7rem;border-top:1px solid var(--line)}
 .pt-a p{margin:.1rem 0 .8rem;white-space:pre-wrap}
+
+/* 十分钟单元 */
+.ten-clock{font-variant-numeric:tabular-nums;color:var(--accent)}
+.ten-quick{white-space:pre-wrap;font-family:inherit;font-size:.95em;line-height:1.65;background:var(--code);border-radius:8px;padding:.8rem .9rem;margin:.4rem 0 .9rem;overflow:auto;max-height:46vh}
+.ten-q{margin:.2rem 0 .8rem;line-height:1.6}
+.ten-q strong{color:var(--dim);font-weight:600;font-size:.85em;letter-spacing:.06em}
