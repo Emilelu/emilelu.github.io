@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T21:29:39.040Z",
+ "generated": "2026-12-07T21:36:07.769Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 163,
@@ -93,7 +93,7 @@
        "title": "英语语法体系核心笔记",
        "order": 1,
        "file": "English/01. Grammar.md",
-       "est": 4,
+       "est": 5,
        "quizItems": 6,
        "tags": [],
        "archived": false
@@ -908,7 +908,7 @@
        "title": "从零学写作 3. 实践（不完整）",
        "order": 3,
        "file": "日本語/03-写作/03. 实践.md",
-       "est": 4,
+       "est": 5,
        "quizItems": 5,
        "tags": [],
        "archived": false
@@ -933,7 +933,7 @@
        "title": "学习观与语法学习法（其他·学习经验）",
        "order": 1,
        "file": "日本語/05-学习法与翻译/01. 学习观与语法学习法.md",
-       "est": 5,
+       "est": 6,
        "quizItems": 3,
        "tags": [],
        "archived": false
@@ -943,7 +943,7 @@
        "title": "词汇·词源·文字（其他·学习经验）",
        "order": 2,
        "file": "日本語/05-学习法与翻译/02. 词汇·词源·文字.md",
-       "est": 4,
+       "est": 5,
        "quizItems": 7,
        "tags": [],
        "archived": false
@@ -1693,7 +1693,7 @@
        "title": "04. 形式名词",
        "order": null,
        "file": "日本語/01-语法/延伸深入·因为你会/04. 形式名词.md",
-       "est": 4,
+       "est": 5,
        "quizItems": 4,
        "tags": [],
        "archived": false
@@ -1723,7 +1723,7 @@
        "title": "06. 情态·敬语·文体",
        "order": null,
        "file": "日本語/01-语法/延伸深入·因为你会/06. 情态·敬语·文体.md",
-       "est": 4,
+       "est": 5,
        "quizItems": 5,
        "tags": [],
        "archived": false
