@@ -282,3 +282,23 @@ if ("serviceWorker" in navigator) {
     try { localStorage.setItem("theme", next); } catch {}
   });
 })();
+
+// 手机端：侧栏默认收起，点页头「目录」展开（≤640px 生效）
+(() => {
+  const head = document.querySelector("header.top");
+  const side = document.querySelector(".shell > .side, .side");
+  if (!head || !side) return;
+  const btn = document.createElement("button");
+  btn.className = "sidebtn";
+  btn.type = "button";
+  btn.textContent = "目录";
+  btn.setAttribute("aria-expanded", "false");
+  btn.setAttribute("aria-controls", "side");
+  side.id = side.id || "side";
+  btn.addEventListener("click", () => {
+    const open = document.body.classList.toggle("side-open");
+    btn.setAttribute("aria-expanded", String(open));
+    btn.textContent = open ? "收起" : "目录";
+  });
+  head.insertBefore(btn, head.querySelector(".topnav") || null);
+})();

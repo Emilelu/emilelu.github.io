@@ -344,3 +344,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:fixed;left:12px;top:-40px;z-index:99;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:8px 12px;text-decoration:none;transition:top .15s}
 .skip:focus{top:12px}
 @media (prefers-reduced-motion: reduce){*{animation-duration:.01ms !important;transition-duration:.01ms !important}}
+
+/* 手机端侧栏开关 */
+.sidebtn{display:none}
+@media (max-width: 640px){
+  .sidebtn{display:inline-flex;align-items:center;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font-size:14px;cursor:pointer}
+  .side{display:none}
+  body.side-open .side{display:block;max-height:60vh;overflow:auto}
+}
