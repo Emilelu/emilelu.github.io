@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T18:14:44.356Z",
+ "generated": "2026-12-07T18:20:38.283Z",
  "root": "10-语言学习",
  "totals": {
-  "pages": 155,
+  "pages": 156,
   "tracks": 8,
-  "units": 34,
-  "quizItems": 802,
+  "units": 35,
+  "quizItems": 810,
   "brokenLinks": 0,
   "dupIds": 0,
   "missingFrontmatter": 17,
@@ -1304,6 +1304,20 @@
        "file": "日本語/01-语法/10-2.0配套笔记/25. 视点与格交替（2.0）.md",
        "est": null,
        "quizItems": 6,
+       "tags": []
+      }
+     ]
+    },
+    {
+     "id": "u-corpus",
+     "lessons": [
+      {
+       "id": "ja-other-99",
+       "title": "现代例句（Tatoeba 语料）",
+       "order": 99,
+       "file": "日本語/99. 现代例句（Tatoeba 语料）（2.0）.md",
+       "est": null,
+       "quizItems": 8,
        "tags": []
       }
      ]
