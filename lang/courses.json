@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T21:01:19.892Z",
+ "generated": "2026-12-07T21:07:37.288Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 162,
@@ -25,7 +25,8 @@
        "file": "00. 总索引.md",
        "est": 3,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "meta-01-02",
@@ -34,7 +35,8 @@
        "file": "97. 例句补充（Tatoeba 开放语料）.md",
        "est": 8,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "meta-01-03",
@@ -43,7 +45,8 @@
        "file": "98. 语料例句（OCAT 接入）.md",
        "est": 5,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "meta-01-04",
@@ -52,7 +55,8 @@
        "file": "99. 词典样本（JMdict 接入）.md",
        "est": 3,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "meta-01-05",
@@ -61,7 +65,8 @@
        "file": "散料清单.md",
        "est": 5,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     }
@@ -80,7 +85,8 @@
        "file": "English/00. 英语总索引.md",
        "est": 3,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-02",
@@ -89,7 +95,8 @@
        "file": "English/01. Grammar.md",
        "est": 4,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-04",
@@ -98,7 +105,8 @@
        "file": "English/03. 托业与雅思备考路线.md",
        "est": 4,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-05",
@@ -107,7 +115,8 @@
        "file": "English/04. 托业速通执行表（hayahayao 法）.md",
        "est": 5,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -121,7 +130,8 @@
        "file": "English/05. 英语学习单元轴（托业阅读 20 + 听力 20）.md",
        "est": 4,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-11",
@@ -130,7 +140,8 @@
        "file": "English/10. L1 连读与弱读（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-14",
@@ -139,7 +150,8 @@
        "file": "English/13. L2 数字、时间与价格（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-17",
@@ -148,7 +160,8 @@
        "file": "English/16. L3 人名、地名与拼写（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-20",
@@ -157,7 +170,8 @@
        "file": "English/19. L4 疑问词与语调（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-23",
@@ -166,7 +180,8 @@
        "file": "English/22. L5 否定与双重否定（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-26",
@@ -175,7 +190,8 @@
        "file": "English/25. L6 建议、请求与许可（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-29",
@@ -184,7 +200,8 @@
        "file": "English/28. L7 办公室场景高频词（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-32",
@@ -193,7 +210,8 @@
        "file": "English/31. L8 出行与物流场景（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-35",
@@ -202,7 +220,8 @@
        "file": "English/34. L9 医疗与健康场景（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-36",
@@ -211,7 +230,8 @@
        "file": "English/35. L10 电话与留言场景（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-37",
@@ -220,7 +240,8 @@
        "file": "English/36. L11 会议与日程场景（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-38",
@@ -229,7 +250,8 @@
        "file": "English/37. L12 面试与人事场景（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-39",
@@ -238,7 +260,8 @@
        "file": "English/38. L13 购物与退款场景（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-40",
@@ -247,7 +270,8 @@
        "file": "English/39. L14 客户服务与投诉场景（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-41",
@@ -256,7 +280,8 @@
        "file": "English/40. L15 天气与交通延误场景（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-42",
@@ -265,7 +290,8 @@
        "file": "English/41. L16 预测题干与关键词（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-43",
@@ -274,7 +300,8 @@
        "file": "English/42. L17 边听边记的缩写系统（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-44",
@@ -283,7 +310,8 @@
        "file": "English/43. L18 语速切换与口音适应（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-45",
@@ -292,7 +320,8 @@
        "file": "English/44. L19 错题复盘模板（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-46",
@@ -301,7 +330,8 @@
        "file": "English/45. L20 全套模考与分数换算（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-97",
@@ -310,7 +340,8 @@
        "file": "English/97. 托业听力音频索引（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-98",
@@ -319,7 +350,8 @@
        "file": "English/98. 托业听力与原文的对齐（本地，不入站）（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -333,7 +365,8 @@
        "file": "English/02. 英语语法弱点.md",
        "est": 5,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-07",
@@ -342,7 +375,8 @@
        "file": "English/06. R1 句子主干与词序（2.0）.md",
        "est": 4,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-08",
@@ -351,7 +385,8 @@
        "file": "English/07. R2 时态与体（2.0）.md",
        "est": 4,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-09",
@@ -360,7 +395,8 @@
        "file": "English/08. R3 主谓一致与倒装（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-10",
@@ -369,7 +405,8 @@
        "file": "English/09. R4 名词、冠词与可数性（2.0）.md",
        "est": 4,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-12",
@@ -378,7 +415,8 @@
        "file": "English/11. R5 代词与指代（2.0）.md",
        "est": 4,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-13",
@@ -387,7 +425,8 @@
        "file": "English/12. R6 形容词、副词与比较（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-15",
@@ -396,7 +435,8 @@
        "file": "English/14. R7 介词与介词短语（2.0）.md",
        "est": 4,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-16",
@@ -405,7 +445,8 @@
        "file": "English/15. R8 非谓语（2.0）.md",
        "est": 4,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-18",
@@ -414,7 +455,8 @@
        "file": "English/17. R9 定语从句与关系词（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-19",
@@ -423,7 +465,8 @@
        "file": "English/18. R10 名词性从句（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-21",
@@ -432,7 +475,8 @@
        "file": "English/20. R11 状语从句与逻辑连接词（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-22",
@@ -441,7 +485,8 @@
        "file": "English/21. R12 虚拟语气与假设（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-24",
@@ -450,7 +495,8 @@
        "file": "English/23. R13 被动语态与施动者省略（2.0）.md",
        "est": 4,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-25",
@@ -459,7 +505,8 @@
        "file": "English/24. R14 词性判断与后缀（2.0）.md",
        "est": 4,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-27",
@@ -468,7 +515,8 @@
        "file": "English/26. R15 近义词替换与搭配（2.0）.md",
        "est": 4,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-28",
@@ -477,7 +525,8 @@
        "file": "English/27. R16 Part 5 单句填空排除法（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-30",
@@ -486,7 +535,8 @@
        "file": "English/29. R17 Part 6 篇章填空（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-31",
@@ -495,7 +545,8 @@
        "file": "English/30. R18 Part 7 长文定位与同义改写（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-33",
@@ -504,7 +555,8 @@
        "file": "English/32. R19 长难句拆解（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "to-01-34",
@@ -513,7 +565,8 @@
        "file": "English/33. R20 阅读综合模拟与时间管理（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     }
@@ -532,7 +585,8 @@
        "file": "IELTS/00. 雅思四科地图（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -546,7 +600,8 @@
        "file": "IELTS/01. 雅思听力：四部分与地图题（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "il-02-02",
@@ -555,7 +610,8 @@
        "file": "IELTS/10. 雅思听力 Section 4：讲座结构与填空预判（2.0）.md",
        "est": 5,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -569,7 +625,8 @@
        "file": "IELTS/02. 雅思阅读：T-F-NG 与 Heading（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "il-03-02",
@@ -578,7 +635,8 @@
        "file": "IELTS/11. 雅思阅读 Passage 3：长难句拆解与人名观点匹配（2.0）.md",
        "est": 4,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -592,7 +650,8 @@
        "file": "IELTS/03. 雅思写作 Task 1：图表描述（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "il-04-02",
@@ -601,7 +660,8 @@
        "file": "IELTS/12. 雅思写作 Task 1：流程图与地图题（2.0）.md",
        "est": 6,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -615,7 +675,8 @@
        "file": "IELTS/04. 雅思写作 Task 2：议论文结构（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "il-05-07",
@@ -624,7 +685,8 @@
        "file": "IELTS/07. 雅思写作 Task 2 四篇范文与批注（2.0）.md",
        "est": 12,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "il-05-09",
@@ -633,7 +695,8 @@
        "file": "IELTS/09. 雅思写作 Task 2 四大类论点库（2.0）.md",
        "est": 6,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -647,7 +710,8 @@
        "file": "IELTS/05. 雅思口语：三部分话术（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "il-05-08",
@@ -656,7 +720,8 @@
        "file": "IELTS/08. 雅思口语 Part 2 十二张话题卡与脚本骨架（2.0）.md",
        "est": 7,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -670,7 +735,8 @@
        "file": "IELTS/06. 雅思学习单元轴（四科 6 单元）.md",
        "est": 3,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     }
@@ -689,7 +755,8 @@
        "file": "日本語/00. 日语总索引.md",
        "est": 3,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -703,7 +770,8 @@
        "file": "日本語/01-语法/00. 语法总索引.md",
        "est": 3,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ot-02-02",
@@ -712,7 +780,8 @@
        "file": "日本語/01-语法/00.1 语法课表地图（2.0 三十课）.md",
        "est": 4,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ot-02-03",
@@ -721,7 +790,8 @@
        "file": "日本語/01-语法/00.2 学习路线（10 周）.md",
        "est": 3,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -735,7 +805,8 @@
        "file": "日本語/02-语音/00. 语音总索引.md",
        "est": 3,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ot-03-02",
@@ -744,7 +815,8 @@
        "file": "日本語/02-语音/01. 声调.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ot-03-03",
@@ -753,7 +825,8 @@
        "file": "日本語/02-语音/02. 语调与音便.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ot-03-04",
@@ -762,7 +835,8 @@
        "file": "日本語/02-语音/03. 五十音与发音体系.md",
        "est": 6,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ot-03-05",
@@ -771,7 +845,8 @@
        "file": "日本語/02-语音/04. 读法与语感.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ot-03-06",
@@ -780,7 +855,8 @@
        "file": "日本語/02-语音/05. 音拍与音节方言.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ot-03-07",
@@ -789,7 +865,8 @@
        "file": "日本語/02-语音/06. 发音技巧.md",
        "est": 4,
        "quizItems": 5,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -803,7 +880,8 @@
        "file": "日本語/03-写作/00. 写作总索引.md",
        "est": 3,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ot-04-02",
@@ -812,7 +890,8 @@
        "file": "日本語/03-写作/01. 基础.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ot-04-03",
@@ -821,7 +900,8 @@
        "file": "日本語/03-写作/02. 进阶.md",
        "est": 5,
        "quizItems": 4,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ot-04-04",
@@ -830,7 +910,8 @@
        "file": "日本語/03-写作/03. 实践.md",
        "est": 4,
        "quizItems": 5,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -844,7 +925,8 @@
        "file": "日本語/05-学习法与翻译/00. 学习法总索引.md",
        "est": 3,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ot-06-02",
@@ -853,7 +935,8 @@
        "file": "日本語/05-学习法与翻译/01. 学习观与语法学习法.md",
        "est": 5,
        "quizItems": 3,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ot-06-03",
@@ -862,7 +945,8 @@
        "file": "日本語/05-学习法与翻译/02. 词汇·词源·文字.md",
        "est": 4,
        "quizItems": 7,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ot-06-04",
@@ -871,7 +955,8 @@
        "file": "日本語/05-学习法与翻译/03. 翻译观.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -885,7 +970,8 @@
        "file": "日本語/06-口语与敬语/00. 口语与敬语总索引.md",
        "est": 3,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ot-07-02",
@@ -894,7 +980,8 @@
        "file": "日本語/06-口语与敬语/01. 会話のコツ.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ot-07-03",
@@ -903,7 +990,8 @@
        "file": "日本語/06-口语与敬语/02. 敬语与委婉.md",
        "est": 4,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -917,7 +1005,8 @@
        "file": "日本語/延伸深入·古日语与日语史/00. 古日语总索引.md",
        "est": 3,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "legacy-0d6c73",
@@ -926,7 +1015,8 @@
        "file": "日本語/延伸深入·古日语与日语史/01. 语法形态史.md",
        "est": 7,
        "quizItems": 5,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "legacy-299716",
@@ -935,7 +1025,8 @@
        "file": "日本語/延伸深入·古日语与日语史/02. 词汇与文字史.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ot-05-04",
@@ -944,7 +1035,8 @@
        "file": "日本語/延伸深入·古日语与日语史/03-课表缺口/03. 助动词（2）推量与判断.md",
        "est": 4,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": true
       },
       {
        "id": "ot-05-05",
@@ -953,7 +1045,8 @@
        "file": "日本語/延伸深入·古日语与日语史/03-课表缺口/04. 助词.md",
        "est": 5,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": true
       },
       {
        "id": "ot-05-06",
@@ -962,7 +1055,8 @@
        "file": "日本語/延伸深入·古日语与日语史/03-课表缺口/05. 敬语与和歌与汉文训读.md",
        "est": 4,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": true
       }
      ]
     },
@@ -976,7 +1070,8 @@
        "file": "日本語/98. 日语散料：练习册与讲义清单（2.0）.md",
        "est": 5,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -990,7 +1085,8 @@
        "file": "日本語/97. 视频笔记索引（自动生成）（2.0）.md",
        "est": 4,
        "quizItems": 4,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -1004,7 +1100,8 @@
        "file": "日本語/01-语法/03-课表缺口/10. 愿望与并列.md",
        "est": 5,
        "quizItems": 5,
-       "tags": []
+       "tags": [],
+       "archived": true
       },
       {
        "id": "ja-other-12",
@@ -1013,7 +1110,8 @@
        "file": "日本語/01-语法/03-课表缺口/12. 副词.md",
        "est": 6,
        "quizItems": 4,
-       "tags": []
+       "tags": [],
+       "archived": true
       },
       {
        "id": "ja-other-14-15",
@@ -1022,7 +1120,8 @@
        "file": "日本語/01-语法/03-课表缺口/14-15. 形式名词（两层）.md",
        "est": 5,
        "quizItems": 7,
-       "tags": []
+       "tags": [],
+       "archived": true
       },
       {
        "id": "ja-other-16",
@@ -1031,7 +1130,8 @@
        "file": "日本語/01-语法/03-课表缺口/16. 复合格助词.md",
        "est": 6,
        "quizItems": 5,
-       "tags": []
+       "tags": [],
+       "archived": true
       },
       {
        "id": "ja-other-17",
@@ -1040,7 +1140,8 @@
        "file": "日本語/01-语法/03-课表缺口/17. 复合副助词.md",
        "est": 5,
        "quizItems": 5,
-       "tags": []
+       "tags": [],
+       "archived": true
       },
       {
        "id": "ja-other-18",
@@ -1049,7 +1150,8 @@
        "file": "日本語/01-语法/03-课表缺口/18. 复合接续助词.md",
        "est": 5,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": true
       }
      ]
     }
@@ -1068,7 +1170,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/00.3 2.0 与 1.0 对照表.md",
        "est": 4,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-00-05",
@@ -1077,7 +1180,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/00.5 三十课全覆盖核对表.md",
        "est": 3,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-00-03",
@@ -1086,7 +1190,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/00.2 1.0 勘误表（BunpoNotes）.md",
        "est": 3,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-00-01",
@@ -1095,7 +1200,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/00. 规范与映射.md",
        "est": 5,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-00-02",
@@ -1104,7 +1210,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/00.1 覆盖矩阵与拆分策略.md",
        "est": 4,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -1118,7 +1225,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/01. 日语句子的骨架.md",
        "est": 4,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-02",
@@ -1127,7 +1235,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/02. 名词句、指示词与人称（2.0）.md",
        "est": 4,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-03",
@@ -1136,7 +1245,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/03. 形容词与て（2.0）.md",
        "est": 3,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-04",
@@ -1145,7 +1255,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/04. 格助词.md",
        "est": 3,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-04b",
@@ -1154,7 +1265,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/04.1 は／が 与主题化.md",
        "est": 3,
        "quizItems": 5,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-05",
@@ -1163,7 +1275,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/05. 动词形态与分类.md",
        "est": 3,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -1177,7 +1290,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/06. 态与否定（2.0）.md",
        "est": 3,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-07",
@@ -1186,7 +1300,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/07. 时与体（2.0）.md",
        "est": 4,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-08",
@@ -1195,7 +1310,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/08. 副助词（限定与程度）.md",
        "est": 3,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-09",
@@ -1204,7 +1320,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/09. 终助词与语气（2.0）.md",
        "est": 3,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-10",
@@ -1213,7 +1330,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/10. 愿望与并列（2.0）.md",
        "est": 4,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -1227,7 +1345,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/11. 情态一（2.0）.md",
        "est": 3,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-12",
@@ -1236,7 +1355,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/12. 情态二：说明、传达与副词（2.0）.md",
        "est": 3,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-13",
@@ -1245,7 +1365,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/13. 复句的层级（2.0）.md",
        "est": 4,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-14",
@@ -1254,7 +1375,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/14. こと与の（2.0）.md",
        "est": 3,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-15",
@@ -1263,7 +1385,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/15. 形式名词一群（2.0）.md",
        "est": 4,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -1277,7 +1400,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/16. 复合格助词（2.0）.md",
        "est": 4,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-17",
@@ -1286,7 +1410,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/17. 复合副助词（2.0）.md",
        "est": 5,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-18",
@@ -1295,7 +1420,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/18. 复合接续助词（2.0）.md",
        "est": 6,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-19",
@@ -1304,7 +1430,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/19. 时体扩展、难易与判断视角（2.0）.md",
        "est": 5,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-20",
@@ -1313,7 +1440,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/20. 惯用骨架：语法化的复合表达（2.0）.md",
        "est": 4,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -1327,7 +1455,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/21. 敬语（2.0）.md",
        "est": 5,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-22",
@@ -1336,7 +1465,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/22. 文体与角色语（2.0）.md",
        "est": 5,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-23",
@@ -1345,7 +1475,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/23. 构词（2.0）.md",
        "est": 4,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-24",
@@ -1354,7 +1485,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/24. 现代日语中的古典表达（2.0）.md",
        "est": 4,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "gm-25",
@@ -1363,7 +1495,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/25. 视点与格交替（2.0）.md",
        "est": 5,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -1377,7 +1510,8 @@
        "file": "日本語/99. 现代例句（Tatoeba 语料）（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     }
@@ -1396,7 +1530,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/古01. 历史假名遣、音便与文语活用（2.0）.md",
        "est": 5,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "cl-02",
@@ -1405,7 +1540,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/古02. 文语助动词（1）：时间与态（2.0）.md",
        "est": 4,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "cl-03",
@@ -1414,7 +1550,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/古03. 文语助动词（2）：推量与判断（2.0）.md",
        "est": 5,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "cl-04",
@@ -1423,7 +1560,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/古04. 文语助词：格・係・接続・副・終（2.0）.md",
        "est": 5,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "cl-05",
@@ -1432,7 +1570,8 @@
        "file": "日本語/01-语法/10-2.0配套笔记/古05. 敬语・和歌修辞・汉文训读・候文（2.0）.md",
        "est": 6,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -1446,7 +1585,8 @@
        "file": "日本語/延伸深入·古日语与日语史/98. 古典例句（青空文庫：方丈記）（2.0）.md",
        "est": 5,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     }
@@ -1465,7 +1605,8 @@
        "file": "日本語/01-语法/延伸深入·日语语法合集/00. 日语语法·总索引.md",
        "est": 5,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ja-legacy-00-because",
@@ -1474,7 +1615,8 @@
        "file": "日本語/01-语法/延伸深入·因为你会/00. 因为你会·总索引.md",
        "est": 3,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ja-legacy-01",
@@ -1483,7 +1625,8 @@
        "file": "日本語/01-语法/延伸深入·因为你会/01. 动词与词类.md",
        "est": 5,
        "quizItems": 4,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ja-legacy-08",
@@ -1492,7 +1635,8 @@
        "file": "日本語/01-语法/延伸深入·日语语法合集/01. 助词.md",
        "est": 4,
        "quizItems": 5,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ja-legacy-09",
@@ -1501,7 +1645,8 @@
        "file": "日本語/01-语法/延伸深入·日语语法合集/02. 名词与名词化.md",
        "est": 5,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ja-legacy-02",
@@ -1510,7 +1655,8 @@
        "file": "日本語/01-语法/延伸深入·因为你会/02. 助词.md",
        "est": 4,
        "quizItems": 3,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ja-legacy-10",
@@ -1519,7 +1665,8 @@
        "file": "日本語/01-语法/延伸深入·日语语法合集/03. 动词·授受·态.md",
        "est": 4,
        "quizItems": 6,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ja-legacy-03",
@@ -1528,7 +1675,8 @@
        "file": "日本語/01-语法/延伸深入·因为你会/03. 谓语·态与体.md",
        "est": 6,
        "quizItems": 5,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ja-legacy-11",
@@ -1537,7 +1685,8 @@
        "file": "日本語/01-语法/延伸深入·日语语法合集/04. 复句与接续.md",
        "est": 4,
        "quizItems": 5,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ja-legacy-04",
@@ -1546,7 +1695,8 @@
        "file": "日本語/01-语法/延伸深入·因为你会/04. 形式名词.md",
        "est": 4,
        "quizItems": 4,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ja-legacy-05",
@@ -1555,7 +1705,8 @@
        "file": "日本語/01-语法/延伸深入·因为你会/05. 复句与接续.md",
        "est": 6,
        "quizItems": 4,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ja-legacy-12",
@@ -1564,7 +1715,8 @@
        "file": "日本語/01-语法/延伸深入·日语语法合集/05. 情态·敬语·文体.md",
        "est": 5,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ja-legacy-06",
@@ -1573,7 +1725,8 @@
        "file": "日本語/01-语法/延伸深入·因为你会/06. 情态·敬语·文体.md",
        "est": 4,
        "quizItems": 5,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ja-legacy-13",
@@ -1582,7 +1735,8 @@
        "file": "日本語/01-语法/延伸深入·日语语法合集/06. 谓语结构·文体.md",
        "est": 4,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ja-legacy-07",
@@ -1591,7 +1745,8 @@
        "file": "日本語/01-语法/延伸深入·因为你会/07. 视点与日汉对比.md",
        "est": 5,
        "quizItems": 5,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ja-legacy-14",
@@ -1600,7 +1755,8 @@
        "file": "日本語/01-语法/延伸深入·日语语法合集/07. 语法体系总论.md",
        "est": 4,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       },
       {
        "id": "ja-legacy-15",
@@ -1609,7 +1765,8 @@
        "file": "日本語/01-语法/延伸深入·日语语法合集/08. 词汇与构词.md",
        "est": 3,
        "quizItems": 4,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     }
@@ -1628,7 +1785,8 @@
        "file": "语言学通识/00. 通识索引.md",
        "est": 3,
        "quizItems": 0,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -1642,7 +1800,8 @@
        "file": "语言学通识/01. 语音学与音系（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -1656,7 +1815,8 @@
        "file": "语言学通识/02. 形态学：词法与活用（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -1670,7 +1830,8 @@
        "file": "语言学通识/03. 句法学：成分、语序与移位（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     },
@@ -1684,7 +1845,8 @@
        "file": "语言学通识/04. 社会语言学：敬语、方言与语体（2.0）.md",
        "est": 3,
        "quizItems": 8,
-       "tags": []
+       "tags": [],
+       "archived": false
       }
      ]
     }
