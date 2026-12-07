@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-07T19:11:12.169Z",
+ "generated": "2026-12-07T19:14:41.460Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 162,
   "tracks": 8,
-  "units": 35,
+  "units": 34,
   "quizItems": 986,
   "brokenLinks": 0,
   "dupIds": 0,
@@ -670,20 +670,6 @@
    "id": "ja-other",
    "units": [
     {
-     "id": "u-00-日语总索引-md",
-     "lessons": [
-      {
-       "id": "ot-01-01",
-       "title": "日语 · 总索引",
-       "order": 0,
-       "file": "日本語/00. 日语总索引.md",
-       "est": null,
-       "quizItems": 0,
-       "tags": []
-      }
-     ]
-    },
-    {
      "id": "u-01-语法",
      "lessons": [
       {
@@ -711,65 +697,6 @@
        "file": "日本語/01-语法/00.1 语法课表地图（2.0 三十课）.md",
        "est": null,
        "quizItems": 0,
-       "tags": []
-      }
-     ]
-    },
-    {
-     "id": "u-other",
-     "lessons": [
-      {
-       "id": "ja-other-10",
-       "title": "10. 愿望与并列",
-       "order": 10,
-       "file": "日本語/01-语法/03-课表缺口/10. 愿望与并列.md",
-       "est": null,
-       "quizItems": 5,
-       "tags": []
-      },
-      {
-       "id": "ja-other-12",
-       "title": "12. 副词",
-       "order": 12,
-       "file": "日本語/01-语法/03-课表缺口/12. 副词.md",
-       "est": null,
-       "quizItems": 4,
-       "tags": []
-      },
-      {
-       "id": "ja-other-14-15",
-       "title": "14-15. 形式名词（两层）",
-       "order": 14,
-       "file": "日本語/01-语法/03-课表缺口/14-15. 形式名词（两层）.md",
-       "est": null,
-       "quizItems": 7,
-       "tags": []
-      },
-      {
-       "id": "ja-other-16",
-       "title": "16. 复合格助词",
-       "order": 16,
-       "file": "日本語/01-语法/03-课表缺口/16. 复合格助词.md",
-       "est": null,
-       "quizItems": 5,
-       "tags": []
-      },
-      {
-       "id": "ja-other-17",
-       "title": "17. 复合副助词",
-       "order": 17,
-       "file": "日本語/01-语法/03-课表缺口/17. 复合副助词.md",
-       "est": null,
-       "quizItems": 5,
-       "tags": []
-      },
-      {
-       "id": "ja-other-18",
-       "title": "18. 复合接续助词",
-       "order": 18,
-       "file": "日本語/01-语法/03-课表缺口/18. 复合接续助词.md",
-       "est": null,
-       "quizItems": 6,
        "tags": []
       }
      ]
@@ -957,35 +884,7 @@
      ]
     },
     {
-     "id": "u-ja-video",
-     "lessons": [
-      {
-       "id": "ja-other-97",
-       "title": "视频笔记索引（昊子·自动整理）（2.0）",
-       "order": 97,
-       "file": "日本語/97. 视频笔记索引（自动生成）（2.0）.md",
-       "est": null,
-       "quizItems": 4,
-       "tags": []
-      }
-     ]
-    },
-    {
-     "id": "u-日本語",
-     "lessons": [
-      {
-       "id": "ja-other-98",
-       "title": "日语散料：练习册与讲义清单（2.0）",
-       "order": 98,
-       "file": "日本語/98. 日语散料：练习册与讲义清单（2.0）.md",
-       "est": null,
-       "quizItems": 8,
-       "tags": []
-      }
-     ]
-    },
-    {
-     "id": "u-延伸深入·古日语与日语史",
+     "id": "u-ja-classical-src",
      "lessons": [
       {
        "id": "ot-05-01",
@@ -994,6 +893,24 @@
        "file": "日本語/延伸深入·古日语与日语史/00. 古日语总索引.md",
        "est": null,
        "quizItems": 0,
+       "tags": []
+      },
+      {
+       "id": "legacy-0d6c73",
+       "title": "01. 语法形态史",
+       "order": 1,
+       "file": "日本語/延伸深入·古日语与日语史/01. 语法形态史.md",
+       "est": null,
+       "quizItems": 5,
+       "tags": []
+      },
+      {
+       "id": "legacy-299716",
+       "title": "02. 词汇与文字史",
+       "order": 2,
+       "file": "日本語/延伸深入·古日语与日语史/02. 词汇与文字史.md",
+       "est": null,
+       "quizItems": 8,
        "tags": []
       },
       {
@@ -1026,24 +943,102 @@
      ]
     },
     {
-     "id": "u-延伸深入-古日语与日语史",
+     "id": "u-ja-corpus",
      "lessons": [
       {
-       "id": "legacy-0d6c73",
-       "title": "01. 语法形态史",
-       "order": 1,
-       "file": "日本語/延伸深入·古日语与日语史/01. 语法形态史.md",
+       "id": "ja-other-98",
+       "title": "日语散料：练习册与讲义清单（2.0）",
+       "order": 98,
+       "file": "日本語/98. 日语散料：练习册与讲义清单（2.0）.md",
+       "est": null,
+       "quizItems": 8,
+       "tags": []
+      }
+     ]
+    },
+    {
+     "id": "u-ja-index",
+     "lessons": [
+      {
+       "id": "ot-01-01",
+       "title": "日语 · 总索引",
+       "order": 0,
+       "file": "日本語/00. 日语总索引.md",
+       "est": null,
+       "quizItems": 0,
+       "tags": []
+      }
+     ]
+    },
+    {
+     "id": "u-ja-video",
+     "lessons": [
+      {
+       "id": "ja-other-97",
+       "title": "视频笔记索引（昊子·自动整理）（2.0）",
+       "order": 97,
+       "file": "日本語/97. 视频笔记索引（自动生成）（2.0）.md",
+       "est": null,
+       "quizItems": 4,
+       "tags": []
+      }
+     ]
+    },
+    {
+     "id": "u-other",
+     "lessons": [
+      {
+       "id": "ja-other-10",
+       "title": "10. 愿望与并列",
+       "order": 10,
+       "file": "日本語/01-语法/03-课表缺口/10. 愿望与并列.md",
        "est": null,
        "quizItems": 5,
        "tags": []
       },
       {
-       "id": "legacy-299716",
-       "title": "02. 词汇与文字史",
-       "order": 2,
-       "file": "日本語/延伸深入·古日语与日语史/02. 词汇与文字史.md",
+       "id": "ja-other-12",
+       "title": "12. 副词",
+       "order": 12,
+       "file": "日本語/01-语法/03-课表缺口/12. 副词.md",
        "est": null,
-       "quizItems": 8,
+       "quizItems": 4,
+       "tags": []
+      },
+      {
+       "id": "ja-other-14-15",
+       "title": "14-15. 形式名词（两层）",
+       "order": 14,
+       "file": "日本語/01-语法/03-课表缺口/14-15. 形式名词（两层）.md",
+       "est": null,
+       "quizItems": 7,
+       "tags": []
+      },
+      {
+       "id": "ja-other-16",
+       "title": "16. 复合格助词",
+       "order": 16,
+       "file": "日本語/01-语法/03-课表缺口/16. 复合格助词.md",
+       "est": null,
+       "quizItems": 5,
+       "tags": []
+      },
+      {
+       "id": "ja-other-17",
+       "title": "17. 复合副助词",
+       "order": 17,
+       "file": "日本語/01-语法/03-课表缺口/17. 复合副助词.md",
+       "est": null,
+       "quizItems": 5,
+       "tags": []
+      },
+      {
+       "id": "ja-other-18",
+       "title": "18. 复合接续助词",
+       "order": 18,
+       "file": "日本語/01-语法/03-课表缺口/18. 复合接续助词.md",
+       "est": null,
+       "quizItems": 6,
        "tags": []
       }
      ]
@@ -1053,6 +1048,20 @@
   {
    "id": "ja-grammar",
    "units": [
+    {
+     "id": "u-jg-0",
+     "lessons": [
+      {
+       "id": "gm-00-03",
+       "title": "2.0 与 1.0 对照表",
+       "order": 3,
+       "file": "日本語/01-语法/10-2.0配套笔记/00.3 2.0 与 1.0 对照表.md",
+       "est": null,
+       "quizItems": 8,
+       "tags": []
+      }
+     ]
+    },
     {
      "id": "u-jg-1",
      "lessons": [
@@ -1144,20 +1153,6 @@
        "file": "日本語/01-语法/10-2.0配套笔记/00.1 覆盖矩阵与拆分策略.md",
        "est": null,
        "quizItems": 0,
-       "tags": []
-      }
-     ]
-    },
-    {
-     "id": "u-jg-0",
-     "lessons": [
-      {
-       "id": "gm-00-03",
-       "title": "2.0 与 1.0 对照表",
-       "order": 3,
-       "file": "日本語/01-语法/10-2.0配套笔记/00.3 2.0 与 1.0 对照表.md",
-       "est": null,
-       "quizItems": 8,
        "tags": []
       }
      ]
