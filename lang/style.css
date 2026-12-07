@@ -261,3 +261,10 @@ section.board em{color:var(--dim);font-style:normal;font-size:.8em}
 .lessonlist{padding-left:1.4rem}
 .lessonlist li{margin:.35rem 0}
 .lessonlist .meta{color:var(--muted);font-size:.85rem;margin-left:.5rem}
+
+/* 学习路径 */
+.pwrap{height:.6rem;background:var(--line);border-radius:99px;overflow:hidden;margin:.8rem 0 .3rem}
+.pbar{height:100%;width:0;background:var(--accent,#3b82f6);transition:width .3s}
+.ptext{color:var(--muted);font-size:.9rem;margin:0 0 1rem}
+.cta{display:inline-block;padding:.5rem .9rem;border-radius:.5rem;background:var(--accent,#3b82f6);color:#fff;text-decoration:none}
+.p-done{color:var(--muted);text-decoration:line-through}
