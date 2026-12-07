@@ -221,3 +221,40 @@ if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register(base + "/sw.js", { scope: base + "/" }).catch(() => {});
   });
 }
+
+/* 右侧悬浮目录：滚动高亮当前小节 */
+(() => {
+  const rail = document.querySelector('.tocrail');
+  if (!rail) return;
+  const links = [...rail.querySelectorAll('a[data-toc]')];
+  if (!links.length) return;
+  const heads = links.map((a) => {
+    let id = a.getAttribute('href').slice(1);
+    try { id = decodeURIComponent(id); } catch {}
+    return document.getElementById(id);
+  });
+  let cur = -1;
+  const paint = (i) => {
+    if (i === cur) return;
+    cur = i;
+    links.forEach((a, j) => a.classList.toggle('on', j === i));
+    const on = links[i];
+    if (on && rail.scrollHeight > rail.clientHeight) {
+      const r = on.getBoundingClientRect(), b = rail.getBoundingClientRect();
+      if (r.top < b.top + 8 || r.bottom > b.bottom - 8) on.scrollIntoView({ block: 'nearest' });
+    }
+  };
+  const tick = () => {
+    const y = window.scrollY + 132;
+    let i = 0;
+    for (let k = 0; k < heads.length; k++) {
+      const h = heads[k];
+      if (!h) continue;
+      if (h.getBoundingClientRect().top + window.scrollY <= y) i = k;
+    }
+    paint(i);
+  };
+  addEventListener('scroll', tick, { passive: true });
+  addEventListener('resize', tick);
+  tick();
+})();
