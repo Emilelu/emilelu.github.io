@@ -331,3 +331,5 @@ section.board em{color:var(--dim);font-style:normal;font-size:.8em}
 .lessonlist .meta{color:var(--muted);font-size:12px;margin-left:8px}
 footer .ftools{opacity:.9}
 footer .fnote{color:var(--muted);font-size:12px}
+.routepaths{margin:6px 0 0;font-size:13px;color:var(--muted)}
+.routepaths a{color:var(--accent)}
