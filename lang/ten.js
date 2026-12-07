@@ -1,6 +1,29 @@
 // 十分钟单元：速查 → 自测 → 下一个，带 10 分钟倒计时
 (() => {
-  const S = window.SRS;
+    // 速查片段是 Markdown：表格渲染成真表格，行内 **粗体**/`代码` 还原，其余保留换行
+  function fmtQuick(md) {
+    const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const inline = (t) => esc(t).replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/`([^`]+)`/g, "<code>$1</code>");
+    const lines = String(md || "").split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+    const isRow = (l) => l.startsWith("|") && l.endsWith("|");
+    const cells = (l) => l.slice(1, -1).split("|").map((c) => c.trim());
+    let out = [], i = 0;
+    while (i < lines.length) {
+      if (isRow(lines[i]) && i + 1 < lines.length && /^\|[\s:|-]+\|$/.test(lines[i + 1])) {
+        const head = cells(lines[i]);
+        i += 2;
+        const body = [];
+        while (i < lines.length && isRow(lines[i])) { body.push(cells(lines[i])); i += 1; }
+        out.push(`<table><thead><tr>${head.map((c) => `<th>${inline(c)}</th>`).join("")}</tr></thead><tbody>${body.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`);
+        continue;
+      }
+      out.push(`<p>${inline(lines[i])}</p>`);
+      i += 1;
+    }
+    return out.join("");
+  }
+
+const S = window.SRS;
   const BASE = window.__BASE || "";
   const host = document.getElementById("ten");
   if (!S || !host) return;
@@ -63,7 +86,7 @@
         host.innerHTML = `<div class="rv-card">
 <p class="rv-k">单元 ${done + 1} / ${units.length} · 剩余 <span class="ten-clock">${mmss(Math.max(0, left))}</span>${shown ? "" : " · 先读速查"}</p>
 <h2 class="rv-t"><a href="${u.url || BASE + "/l/" + u.id + "/"}">${u.title}</a></h2>
-<pre class="ten-quick">${u.quick.replace(/</g, "&lt;")}</pre>
+<div class="ten-quick">${fmtQuick(u.quick)}</div>
 <div class="ten-q"><strong>自测</strong>　${u.q}</div>
 ${shown ? `<div class="pt-a"><p>${u.a}</p><div class="rv-btns"><button class="btn" data-act="ok">记得</button><button class="btn ghost" data-act="no">不记得</button></div></div>`
         : `<div class="rv-btns"><button class="btn" data-act="show">开始答题</button><button class="btn ghost" data-act="skip">跳过</button></div>`}
