@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T18:30:42.961Z",
+ "generated": "2026-12-07T18:32:17.329Z",
  "root": "10-语言学习",
  "totals": {
-  "pages": 160,
+  "pages": 161,
   "tracks": 8,
   "units": 35,
-  "quizItems": 842,
+  "quizItems": 850,
   "brokenLinks": 0,
   "dupIds": 0,
   "missingFrontmatter": 17,
@@ -571,6 +571,15 @@
        "title": "03. 雅思写作 Task 1：图表描述（2.0）",
        "order": 3,
        "file": "IELTS/03. 雅思写作 Task 1：图表描述（2.0）.md",
+       "est": null,
+       "quizItems": 8,
+       "tags": []
+      },
+      {
+       "id": "il-03-02",
+       "title": "11. 雅思阅读 Passage 3：长难句拆解与人名观点匹配（2.0）",
+       "order": 16,
+       "file": "IELTS/11. 雅思阅读 Passage 3：长难句拆解与人名观点匹配（2.0）.md",
        "est": null,
        "quizItems": 8,
        "tags": []
