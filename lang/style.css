@@ -140,7 +140,7 @@ a.wl:hover { border-bottom-style: solid; }
 .wl-missing { color: var(--dim); border-bottom: 1px dotted var(--dim); }
 .task { display: inline-flex; gap: 6px; align-items: baseline; }
 .hero { max-width: 720px; }
-.lede { font-size: 17.5px; color: var(--dim); }
+.lede, .lead { font-size: 17.5px; color: var(--dim); }
 .stats { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 14px; font-family: ui-sans-serif, system-ui, sans-serif; }
 .stats strong { font-weight: 600; }
 .hint { margin-top: 2em; font-size: 14.5px; }
