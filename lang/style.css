@@ -312,3 +312,20 @@ section.board em{color:var(--dim);font-style:normal;font-size:.8em}
 }
 
 .empty{border:1px dashed var(--line);border-radius:.6rem;padding:.9rem 1rem;color:var(--muted);background:var(--card)}
+
+/* 路线首页与课程线侧栏 */
+.routes{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:28px 0}
+.route{display:flex;flex-direction:column;gap:4px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--card);text-decoration:none;transition:border-color .15s,transform .15s}
+.route:hover{border-color:var(--accent);transform:translateY(-2px)}
+.route .rt{font-size:20px;font-weight:650;color:var(--fg)}
+.route .rn{font-size:13px;color:var(--muted)}
+.route .rs{font-size:12px;color:var(--muted)}
+.side .navh{font-size:12px;letter-spacing:.08em;color:var(--muted);margin:14px 0 6px}
+.side .navu{font-size:12px;color:var(--muted);margin:12px 0 4px;border-top:1px dashed var(--line);padding-top:8px}
+.side .navl{list-style:none;margin:0;padding:0}
+.side .navlink{display:block;padding:3px 0;font-size:13px;line-height:1.45}
+.unit{margin:26px 0 10px}
+.unitname{font-size:15px;color:var(--muted);margin:18px 0 6px}
+.lessonlist{margin:0;padding-left:20px}
+.lessonlist li{margin:5px 0}
+.lessonlist .meta{color:var(--muted);font-size:12px;margin-left:8px}
