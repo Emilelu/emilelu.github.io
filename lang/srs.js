@@ -34,6 +34,7 @@
 
   /** 标记完成/取消完成（读完一课的“做过”状态，与复习分开） */
   function markDone(state, slug, done = true, now = Date.now()) {
+    if (typeof done === "number") { now = done; done = true; }   // 容错：markDone(st, slug, 时间戳)
     const s = clone(state);
     const it = s.items[slug] || { box: 0, reps: 0, lapses: 0, last: 0, next: 0 };
     it.done = done ? now : 0;

@@ -62,7 +62,7 @@
         const shown = phase === "answer";
         host.innerHTML = `<div class="rv-card">
 <p class="rv-k">单元 ${done + 1} / ${units.length} · 剩余 <span class="ten-clock">${mmss(Math.max(0, left))}</span>${shown ? "" : " · 先读速查"}</p>
-<h2 class="rv-t"><a href="${BASE}/${u.slug}.html">${u.title}</a></h2>
+<h2 class="rv-t"><a href="${u.url || BASE + "/l/" + u.id + "/"}">${u.title}</a></h2>
 <pre class="ten-quick">${u.quick.replace(/</g, "&lt;")}</pre>
 <div class="ten-q"><strong>自测</strong>　${u.q}</div>
 ${shown ? `<div class="pt-a"><p>${u.a}</p><div class="rv-btns"><button class="btn" data-act="ok">记得</button><button class="btn ghost" data-act="no">不记得</button></div></div>`
@@ -72,8 +72,8 @@ ${shown ? `<div class="pt-a"><p>${u.a}</p><div class="rv-btns"><button class="bt
         const q = (sel) => host.querySelector(sel);
         if (q('[data-act="show"]')) q('[data-act="show"]').addEventListener("click", () => { phase = "answer"; render(); });
         if (q('[data-act="skip"]')) q('[data-act="skip"]').addEventListener("click", () => { i += 1; phase = "read"; render(); });
-        if (q('[data-act="ok"]')) q('[data-act="ok"]').addEventListener("click", () => { state = S.review(state, u.slug, true); save(state); done += 1; i += 1; phase = "read"; render(); });
-        if (q('[data-act="no"]')) q('[data-act="no"]').addEventListener("click", () => { state = S.review(state, u.slug, false); save(state); done += 1; i += 1; phase = "read"; render(); });
+        if (q('[data-act="ok"]')) q('[data-act="ok"]').addEventListener("click", () => { state = S.review(state, u.id || u.slug, true); save(state); done += 1; i += 1; phase = "read"; render(); });
+        if (q('[data-act="no"]')) q('[data-act="no"]').addEventListener("click", () => { state = S.review(state, u.id || u.slug, false); save(state); done += 1; i += 1; phase = "read"; render(); });
       };
       render();
     });
