@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:44:48.818Z",
+ "generated": "2026-12-08T00:51:31.621Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 163,
@@ -9,7 +9,7 @@
   "brokenLinks": 0,
   "dupIds": 0,
   "missingFrontmatter": 17,
-  "missingOrder": 21
+  "missingOrder": 0
  },
  "tracks": [
   {
@@ -25,6 +25,16 @@
        "file": "00. 总索引.md",
        "est": 3,
        "quizItems": 0,
+       "tags": [],
+       "archived": false
+      },
+      {
+       "id": "meta-01-05",
+       "title": "散料清单（本地散料 / 视频源 / 巨人肩膀）",
+       "order": 50,
+       "file": "散料清单.md",
+       "est": 5,
+       "quizItems": 6,
        "tags": [],
        "archived": false
       },
@@ -55,16 +65,6 @@
        "file": "99. 词典样本（JMdict 接入）.md",
        "est": 3,
        "quizItems": 0,
-       "tags": [],
-       "archived": false
-      },
-      {
-       "id": "meta-01-05",
-       "title": "散料清单（本地散料 / 视频源 / 巨人肩膀）",
-       "order": null,
-       "file": "散料清单.md",
-       "est": 5,
-       "quizItems": 6,
        "tags": [],
        "archived": false
       }
@@ -1144,6 +1144,36 @@
      "id": "u-jg-0",
      "lessons": [
       {
+       "id": "gm-00-01",
+       "title": "2.0 配套笔记：规范与 1.0 映射",
+       "order": 0,
+       "file": "日本語/01-语法/10-2.0配套笔记/00. 规范与映射.md",
+       "est": 5,
+       "quizItems": 0,
+       "tags": [],
+       "archived": false
+      },
+      {
+       "id": "gm-00-02",
+       "title": "覆盖矩阵：01-语法全部内容 → 2.0 三十课",
+       "order": 0.1,
+       "file": "日本語/01-语法/10-2.0配套笔记/00.1 覆盖矩阵与拆分策略.md",
+       "est": 4,
+       "quizItems": 0,
+       "tags": [],
+       "archived": false
+      },
+      {
+       "id": "gm-00-03",
+       "title": "00.2 1.0 勘误表（BunpoNotes）",
+       "order": 0.2,
+       "file": "日本語/01-语法/10-2.0配套笔记/00.2 1.0 勘误表（BunpoNotes）.md",
+       "est": 3,
+       "quizItems": 0,
+       "tags": [],
+       "archived": false
+      },
+      {
        "id": "gm-00-04",
        "title": "2.0 与 1.0 对照表",
        "order": 3,
@@ -1159,36 +1189,6 @@
        "order": 5,
        "file": "日本語/01-语法/10-2.0配套笔记/00.5 三十课全覆盖核对表.md",
        "est": 3,
-       "quizItems": 0,
-       "tags": [],
-       "archived": false
-      },
-      {
-       "id": "gm-00-03",
-       "title": "00.2 1.0 勘误表（BunpoNotes）",
-       "order": null,
-       "file": "日本語/01-语法/10-2.0配套笔记/00.2 1.0 勘误表（BunpoNotes）.md",
-       "est": 3,
-       "quizItems": 0,
-       "tags": [],
-       "archived": false
-      },
-      {
-       "id": "gm-00-01",
-       "title": "2.0 配套笔记：规范与 1.0 映射",
-       "order": null,
-       "file": "日本語/01-语法/10-2.0配套笔记/00. 规范与映射.md",
-       "est": 5,
-       "quizItems": 0,
-       "tags": [],
-       "archived": false
-      },
-      {
-       "id": "gm-00-02",
-       "title": "覆盖矩阵：01-语法全部内容 → 2.0 三十课",
-       "order": null,
-       "file": "日本語/01-语法/10-2.0配套笔记/00.1 覆盖矩阵与拆分策略.md",
-       "est": 4,
        "quizItems": 0,
        "tags": [],
        "archived": false
@@ -1604,19 +1604,9 @@
      "id": "u-legacy",
      "lessons": [
       {
-       "id": "ja-legacy-00-collection",
-       "title": "00. 日语语法·总索引",
-       "order": null,
-       "file": "日本語/01-语法/延伸深入·日语语法合集/00. 日语语法·总索引.md",
-       "est": 5,
-       "quizItems": 0,
-       "tags": [],
-       "archived": false
-      },
-      {
        "id": "ja-legacy-00-because",
        "title": "00. 因为你会·总索引",
-       "order": null,
+       "order": 100,
        "file": "日本語/01-语法/延伸深入·因为你会/00. 因为你会·总索引.md",
        "est": 3,
        "quizItems": 0,
@@ -1626,7 +1616,7 @@
       {
        "id": "ja-legacy-01",
        "title": "01. 动词与词类",
-       "order": null,
+       "order": 101,
        "file": "日本語/01-语法/延伸深入·因为你会/01. 动词与词类.md",
        "est": 5,
        "quizItems": 4,
@@ -1634,29 +1624,9 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-08",
-       "title": "01. 助词",
-       "order": null,
-       "file": "日本語/01-语法/延伸深入·日语语法合集/01. 助词.md",
-       "est": 4,
-       "quizItems": 5,
-       "tags": [],
-       "archived": false
-      },
-      {
-       "id": "ja-legacy-09",
-       "title": "02. 名词与名词化",
-       "order": null,
-       "file": "日本語/01-语法/延伸深入·日语语法合集/02. 名词与名词化.md",
-       "est": 5,
-       "quizItems": 8,
-       "tags": [],
-       "archived": false
-      },
-      {
        "id": "ja-legacy-02",
        "title": "02. 助词",
-       "order": null,
+       "order": 102,
        "file": "日本語/01-语法/延伸深入·因为你会/02. 助词.md",
        "est": 4,
        "quizItems": 3,
@@ -1664,19 +1634,9 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-10",
-       "title": "03. 动词·授受·态",
-       "order": null,
-       "file": "日本語/01-语法/延伸深入·日语语法合集/03. 动词·授受·态.md",
-       "est": 4,
-       "quizItems": 6,
-       "tags": [],
-       "archived": false
-      },
-      {
        "id": "ja-legacy-03",
        "title": "03. 谓语·态与体",
-       "order": null,
+       "order": 103,
        "file": "日本語/01-语法/延伸深入·因为你会/03. 谓语·态与体.md",
        "est": 6,
        "quizItems": 5,
@@ -1684,19 +1644,9 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-11",
-       "title": "04. 复句与接续",
-       "order": null,
-       "file": "日本語/01-语法/延伸深入·日语语法合集/04. 复句与接续.md",
-       "est": 4,
-       "quizItems": 5,
-       "tags": [],
-       "archived": false
-      },
-      {
        "id": "ja-legacy-04",
        "title": "04. 形式名词",
-       "order": null,
+       "order": 104,
        "file": "日本語/01-语法/延伸深入·因为你会/04. 形式名词.md",
        "est": 5,
        "quizItems": 4,
@@ -1706,7 +1656,7 @@
       {
        "id": "ja-legacy-05",
        "title": "05. 复句与接续",
-       "order": null,
+       "order": 105,
        "file": "日本語/01-语法/延伸深入·因为你会/05. 复句与接续.md",
        "est": 6,
        "quizItems": 4,
@@ -1714,19 +1664,9 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-12",
-       "title": "05. 情态·敬语·文体",
-       "order": null,
-       "file": "日本語/01-语法/延伸深入·日语语法合集/05. 情态·敬语·文体.md",
-       "est": 5,
-       "quizItems": 8,
-       "tags": [],
-       "archived": false
-      },
-      {
        "id": "ja-legacy-06",
        "title": "06. 情态·敬语·文体",
-       "order": null,
+       "order": 106,
        "file": "日本語/01-语法/延伸深入·因为你会/06. 情态·敬语·文体.md",
        "est": 5,
        "quizItems": 5,
@@ -1734,19 +1674,9 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-13",
-       "title": "06. 谓语结构·文体",
-       "order": null,
-       "file": "日本語/01-语法/延伸深入·日语语法合集/06. 谓语结构·文体.md",
-       "est": 4,
-       "quizItems": 8,
-       "tags": [],
-       "archived": false
-      },
-      {
        "id": "ja-legacy-07",
        "title": "07. 视点与日汉对比",
-       "order": null,
+       "order": 107,
        "file": "日本語/01-语法/延伸深入·因为你会/07. 视点与日汉对比.md",
        "est": 5,
        "quizItems": 5,
@@ -1754,9 +1684,79 @@
        "archived": false
       },
       {
+       "id": "ja-legacy-00-collection",
+       "title": "00. 日语语法·总索引",
+       "order": 200,
+       "file": "日本語/01-语法/延伸深入·日语语法合集/00. 日语语法·总索引.md",
+       "est": 5,
+       "quizItems": 0,
+       "tags": [],
+       "archived": false
+      },
+      {
+       "id": "ja-legacy-08",
+       "title": "01. 助词",
+       "order": 201,
+       "file": "日本語/01-语法/延伸深入·日语语法合集/01. 助词.md",
+       "est": 4,
+       "quizItems": 5,
+       "tags": [],
+       "archived": false
+      },
+      {
+       "id": "ja-legacy-09",
+       "title": "02. 名词与名词化",
+       "order": 202,
+       "file": "日本語/01-语法/延伸深入·日语语法合集/02. 名词与名词化.md",
+       "est": 5,
+       "quizItems": 8,
+       "tags": [],
+       "archived": false
+      },
+      {
+       "id": "ja-legacy-10",
+       "title": "03. 动词·授受·态",
+       "order": 203,
+       "file": "日本語/01-语法/延伸深入·日语语法合集/03. 动词·授受·态.md",
+       "est": 4,
+       "quizItems": 6,
+       "tags": [],
+       "archived": false
+      },
+      {
+       "id": "ja-legacy-11",
+       "title": "04. 复句与接续",
+       "order": 204,
+       "file": "日本語/01-语法/延伸深入·日语语法合集/04. 复句与接续.md",
+       "est": 4,
+       "quizItems": 5,
+       "tags": [],
+       "archived": false
+      },
+      {
+       "id": "ja-legacy-12",
+       "title": "05. 情态·敬语·文体",
+       "order": 205,
+       "file": "日本語/01-语法/延伸深入·日语语法合集/05. 情态·敬语·文体.md",
+       "est": 5,
+       "quizItems": 8,
+       "tags": [],
+       "archived": false
+      },
+      {
+       "id": "ja-legacy-13",
+       "title": "06. 谓语结构·文体",
+       "order": 206,
+       "file": "日本語/01-语法/延伸深入·日语语法合集/06. 谓语结构·文体.md",
+       "est": 4,
+       "quizItems": 8,
+       "tags": [],
+       "archived": false
+      },
+      {
        "id": "ja-legacy-14",
        "title": "07. 语法体系总论",
-       "order": null,
+       "order": 207,
        "file": "日本語/01-语法/延伸深入·日语语法合集/07. 语法体系总论.md",
        "est": 4,
        "quizItems": 8,
@@ -1766,7 +1766,7 @@
       {
        "id": "ja-legacy-15",
        "title": "08. 词汇与构词",
-       "order": null,
+       "order": 208,
        "file": "日本語/01-语法/延伸深入·日语语法合集/08. 词汇与构词.md",
        "est": 3,
        "quizItems": 4,
