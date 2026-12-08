@@ -8,7 +8,7 @@
   const items = st.items || {};
   const DAY = 86400000;
   const LABELS = { "ja-grammar": "日语 2.0 语法", "ja-classical": "古日语（延伸）", "ja-other": "日语其他",
-    "en-toeic": "英语·托业", ielts: "英语·雅思", ling: "语言学通识" };
+    en: "英语·总纲", "en-toeic": "英语·托业", ielts: "英语·雅思", ling: "语言学通识" };
 
   const el = (id) => document.getElementById(id);
   const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);

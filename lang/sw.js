@@ -6,7 +6,7 @@ const CORE = [
   "./md.js", "./transfer.js", "./palette.js", "./stats.js", "./review.js", "./practice.js",
   "./search.json", "./units.json", "./practice.json", "./output.json", "./courses.json",
   "./t/", "./t/ja-grammar/", "./t/ja-classical/", "./t/ja-other/",
-  "./t/en-toeic/", "./t/ielts/", "./t/ling/", "./t/meta/",
+  "./t/en/", "./t/en-toeic/", "./t/ielts/", "./t/ling/", "./t/meta/",
   "./path/ja-grammar/", "./path/en-toeic/", "./path/ielts/",
   "./ja/", "./en/", "./ling/", "./lib/",
   "./stats.html", "./manifest.webmanifest", "./icon.svg",

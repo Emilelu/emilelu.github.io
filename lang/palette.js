@@ -52,7 +52,7 @@
 
 
   // 路线页数从 courses.json 现算，避免写死后与实际课数脱节
-  const ROUTE_TRACKS = { ja: ["ja-grammar", "ja-classical", "ja-other"], en: ["en-toeic", "en-ielts"], ling: ["ling"] };
+  const ROUTE_TRACKS = { ja: ["ja-grammar", "ja-classical", "ja-other"], en: ["en", "en-toeic", "ielts"], ling: ["ling"] };
   const NAMES = { ja: "日语", en: "英语", ling: "通识" };
   let counted = false;
   const applyCounts = () => {
