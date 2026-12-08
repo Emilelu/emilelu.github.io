@@ -143,6 +143,7 @@ a.wl:hover { border-bottom-style: solid; }
 .wl-missing { color: var(--dim); border-bottom: 1px dotted var(--dim); }
 .task { display: inline-flex; gap: 6px; align-items: baseline; }
 .hero { max-width: 720px; }
+
 .lede, .lead { font-size: 17.5px; color: var(--dim); }
 .stats { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 14px; font-family: ui-sans-serif, system-ui, sans-serif; }
 .stats strong { font-weight: 600; }
@@ -329,7 +330,7 @@ section.board em{color:var(--dim);font-style:normal;font-size:.8em}
 .empty{border:1px dashed var(--line);border-radius:.6rem;padding:.9rem 1rem;color:var(--muted);background:var(--card)}
 
 /* 路线首页与课程线侧栏 */
-.routes{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:28px 0}
+.routes{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:28px 0}
 .route{display:flex;flex-direction:column;gap:4px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--card);text-decoration:none;transition:border-color .15s,transform .15s}
 .route:hover{border-color:var(--accent);transform:translateY(-2px)}
 .route .rt{font-size:20px;font-weight:650;color:var(--fg)}
