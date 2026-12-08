@@ -13,6 +13,7 @@
   --surface: #fff;
   --tip: #2f6f4f;
   --warn: #9a4a2b;
+  --fold: #46597a;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -30,6 +31,7 @@
     --surface: #1d1b16;
   --tip: #86c79b;
   --warn: #e59a72;
+  --fold: #9fb6dc;
   }
 }
 /* 手动切换：显式覆盖系统偏好 */
