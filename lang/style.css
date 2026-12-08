@@ -5,6 +5,7 @@
   --muted: #6f6a63;
   --line: #e3ded6;
   --accent: #8a5a2b;
+  --on-accent: #fff;
   --card: #fff;
   --code: #f2efe9;
   --wl: #2f6f8f;
@@ -23,6 +24,7 @@
     --muted: #9a948a;
     --line: #2c2a24;
     --accent: #d9a05b;
+    --on-accent: #1b1a15;
     --card: #1d1b16;
     --code: #221f19;
     --wl: #7fb6cf;
@@ -35,8 +37,8 @@
   }
 }
 /* 手动切换：显式覆盖系统偏好 */
-html[data-theme="light"]{--bg:#fbfaf8;--fg:#23201c;--dim:#6f6a63;--muted:#6f6a63;--line:#e3ded6;--accent:#8a5a2b;--card:#fff;--code:#f2efe9;--wl:#2f6f8f;--bg2:#f4f1ea;--ink:#23201c;--surface:#fff;--tip:#2f6f4f;--warn:#9a4a2b;--fold:#46597a}
-html[data-theme="dark"]{--bg:#16150f;--fg:#e8e3d9;--dim:#9a948a;--muted:#9a948a;--line:#2c2a24;--accent:#d9a05b;--card:#1d1b16;--code:#221f19;--wl:#7fb6cf;--bg2:#211f18;--ink:#e8e3d9;--surface:#1d1b16;--tip:#86c79b;--warn:#e59a72;--fold:#9fb6dc}
+html[data-theme="light"]{--bg:#fbfaf8;--fg:#23201c;--dim:#6f6a63;--muted:#6f6a63;--line:#e3ded6;--accent:#8a5a2b;--card:#fff;--code:#f2efe9;--wl:#2f6f8f;--bg2:#f4f1ea;--ink:#23201c;--surface:#fff;--tip:#2f6f4f;--warn:#9a4a2b;--fold:#46597a;--on-accent:#fff}
+html[data-theme="dark"]{--bg:#16150f;--fg:#e8e3d9;--dim:#9a948a;--muted:#9a948a;--line:#2c2a24;--accent:#d9a05b;--card:#1d1b16;--code:#221f19;--wl:#7fb6cf;--bg2:#211f18;--ink:#e8e3d9;--surface:#1d1b16;--tip:#86c79b;--warn:#e59a72;--fold:#9fb6dc;--on-accent:#1b1a15}
 .themebtn{display:inline-flex;align-items:center;gap:2px;margin-left:10px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);cursor:pointer;font-size:14px;line-height:1}
 .themebtn .ico-sun,.themebtn .ico-moon{opacity:.35}
 html[data-theme="dark"] .themebtn .ico-moon{opacity:1}
@@ -284,7 +286,7 @@ section.board em{color:var(--dim);font-style:normal;font-size:.8em}
 .pwrap{height:.6rem;background:var(--line);border-radius:99px;overflow:hidden;margin:.8rem 0 .3rem}
 .pbar{height:100%;width:0;background:var(--accent,#3b82f6);transition:width .3s}
 .ptext{color:var(--muted);font-size:.9rem;margin:0 0 1rem}
-.cta{display:inline-block;padding:.5rem .9rem;border-radius:.5rem;background:var(--accent,#3b82f6);color:#fff;text-decoration:none}
+.cta{display:inline-block;padding:.5rem .9rem;border-radius:.5rem;background:var(--accent,#3b82f6);color:var(--on-accent,#fff);text-decoration:none}
 .p-done{color:var(--muted);text-decoration:line-through}
 
 /* 统计页 */
@@ -299,7 +301,7 @@ section.board em{color:var(--dim);font-style:normal;font-size:.8em}
 .st-num{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
 .heat{display:flex;gap:.3rem;margin:.6rem 0 1.4rem}
 .heat .cell{width:1.5rem;height:1.5rem;border-radius:.3rem;background:var(--line);display:grid;place-items:center;font-size:.7rem;color:var(--muted)}
-.heat .cell.on{background:var(--accent,#3b82f6);color:#fff}
+.heat .cell.on{background:var(--accent,#3b82f6);color:var(--on-accent,#fff)}
 
 /* 命令面板 */
 .cmdk{position:fixed;inset:0;background:rgba(0,0,0,.35);display:grid;place-items:start center;padding-top:12vh;z-index:60}
@@ -370,7 +372,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 /* 统计页顶部：今天该做什么 */
 .today{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:18px 0 22px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px}
 .today b{font-size:15px}
-.today .cta{display:inline-flex;align-items:center;padding:7px 14px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-size:14px}
+.today .cta{display:inline-flex;align-items:center;padding:7px 14px;border-radius:999px;background:var(--accent);color:var(--on-accent,#fff);text-decoration:none;font-size:14px}
 .today .cta.done{background:transparent;color:var(--dim);border:1px dashed var(--line)}
 .today .today-alt{display:inline-flex;align-items:center;gap:8px;color:var(--dim);font-size:14px}
 .today .today-alt .cta{background:transparent;color:var(--fg);border:1px solid var(--line)}
