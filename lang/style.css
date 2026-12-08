@@ -127,8 +127,8 @@ p { margin: .7em 0; }
 ul, ol { padding-left: 1.3em; }
 li { margin: .3em 0; }
 hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
-code { background: var(--code); padding: .1em .36em; border-radius: 4px; font-size: .9em; font-family: ui-monospace, "Cascadia Code", Menlo, monospace; }
-pre { background: var(--code); padding: 14px 16px; border-radius: 10px; overflow: auto; font-size: 13.5px; line-height: 1.6; }
+code { background: var(--code); padding: .1em .36em; border-radius: 4px; font-size: .9em; font-family: ui-monospace, "Cascadia Code", Menlo, monospace; overflow-wrap: anywhere; }
+pre { background: var(--code); padding: 14px 16px; border-radius: 10px; overflow: auto; max-width: 100%; font-size: 13.5px; line-height: 1.6; }
 pre code { background: 0; padding: 0; }
 .tw { overflow-x: auto; margin: 1.1em 0; }
 table { border-collapse: collapse; width: 100%; font-size: 14.5px; font-family: ui-sans-serif, system-ui, "PingFang SC", sans-serif; }
@@ -166,7 +166,7 @@ footer { margin-top: 4em; padding-top: 1em; border-top: 1px solid var(--line); f
   .tocrail { display: none; }
 }
 @media (max-width: 900px) {
-  .shell { grid-template-columns: 1fr; }
+  .shell { grid-template-columns: minmax(0, 1fr); }
   .side { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--line); padding: 12px 20px; max-height: 40vh; }
   main { padding: 26px 20px 80px; }
 }
