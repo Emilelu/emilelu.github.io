@@ -89,7 +89,8 @@
 
 
   /** 读取并迁移：旧 id 的进度按 id-migrate 映射改名（只做一次，写回本地） */
-  function load(store) {
+  // store 省略时退回 localStorage：少传一个参数就静默丢进度的坑，已经在真机上踩过一次
+  function load(store = (typeof localStorage !== "undefined" ? localStorage : null)) {
     const KEY_ = "lpn.v1";
     let st;
     try { st = JSON.parse(store.getItem(KEY_)) || empty(); } catch (e) { st = empty(); }

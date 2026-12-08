@@ -422,3 +422,7 @@ code b{font-weight:700;color:var(--fg);background:none}
 .ten-quick th,.ten-quick td{border:1px solid var(--line);padding:.3rem .5rem;text-align:left}
 .ten-quick th{background:var(--bg2);font-weight:600}
 .ten-quick p{margin:.25rem 0}
+
+/* 路线页：已读标记 */
+.lesson-done{position:relative}
+.lesson-done::after{content:" ✓";color:var(--accent);font-weight:700}

@@ -272,3 +272,21 @@ if ("serviceWorker" in navigator) {
   });
   head.insertBefore(btn, head.querySelector(".topnav") || null);
 })();
+
+// 路线页（/t/xxx/）把已读的课标出来：读路线图就知道学到哪了
+(() => {
+  if (!/\/t\/[^/]+\/?$/.test(location.pathname)) return;
+  if (!window.SRS || typeof SRS.load !== "function") return;
+  const state = SRS.load(localStorage);
+  let marked = 0;
+  document.querySelectorAll("main a[href*='/l/']").forEach((a) => {
+    const m = a.getAttribute("href").match(/\/l\/([^/?#]+)\//);
+    if (!m) return;
+    const it = state.items && state.items[m[1]];
+    if (!it || !it.done) return;
+    a.classList.add("lesson-done");
+    a.setAttribute("aria-label", `${(a.textContent || "").trim()}（已读）`);
+    marked += 1;
+  });
+  if (marked) document.body.dataset.doneShown = String(marked);
+})();
