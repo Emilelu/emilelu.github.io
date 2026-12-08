@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T10:42:01.196Z",
+ "generated": "2026-12-08T10:47:53.478Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 150,
@@ -1089,7 +1089,7 @@
        "title": "02. 名词句、指示词与人称",
        "order": 2,
        "file": "日本語/01-语法/10-2.0配套笔记/02. 名词句、指示词与人称.md",
-       "est": 4,
+       "est": 5,
        "quizItems": 6,
        "tags": [],
        "archived": false
@@ -1099,7 +1099,7 @@
        "title": "03. 形容词与て",
        "order": 3,
        "file": "日本語/01-语法/10-2.0配套笔记/03. 形容词与て.md",
-       "est": 5,
+       "est": 6,
        "quizItems": 6,
        "tags": [],
        "archived": false
@@ -1119,7 +1119,7 @@
        "title": "05. 动词形态与分类",
        "order": 5,
        "file": "日本語/01-语法/10-2.0配套笔记/05. 动词形态与分类.md",
-       "est": 3,
+       "est": 4,
        "quizItems": 6,
        "tags": [],
        "archived": false
@@ -1199,7 +1199,7 @@
        "title": "12. 情态二：说明、传达与副词",
        "order": 12,
        "file": "日本語/01-语法/10-2.0配套笔记/12. 情态二：说明、传达与副词.md",
-       "est": 4,
+       "est": 5,
        "quizItems": 6,
        "tags": [],
        "archived": false
@@ -1229,7 +1229,7 @@
        "title": "15. 形式名词一群",
        "order": 15,
        "file": "日本語/01-语法/10-2.0配套笔记/15. 形式名词一群.md",
-       "est": 4,
+       "est": 5,
        "quizItems": 6,
        "tags": [],
        "archived": false
@@ -1264,7 +1264,7 @@
        "title": "18. 复合接续助词",
        "order": 18,
        "file": "日本語/01-语法/10-2.0配套笔记/18. 复合接续助词.md",
-       "est": 9,
+       "est": 10,
        "quizItems": 8,
        "tags": [],
        "archived": false
@@ -1284,7 +1284,7 @@
        "title": "20. 惯用骨架：语法化的复合表达",
        "order": 20,
        "file": "日本語/01-语法/10-2.0配套笔记/20. 惯用骨架：语法化的复合表达.md",
-       "est": 11,
+       "est": 12,
        "quizItems": 8,
        "tags": [],
        "archived": false
