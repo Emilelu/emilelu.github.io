@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-08T07:30:34.889Z",
+ "generated": "2026-12-08T08:17:54.856Z",
  "root": "10-语言学习",
  "totals": {
-  "pages": 153,
+  "pages": 149,
   "tracks": 9,
   "units": 39,
   "quizItems": 943,
   "draftLessons": 0,
-  "brokenLinks": 13,
+  "brokenLinks": 0,
   "dupIds": 0,
   "missingFrontmatter": 17,
   "missingOrder": 0
@@ -1061,51 +1061,11 @@
      "lessons": [
       {
        "id": "gm-00-01",
-       "title": "00. 规范与映射",
+       "title": "00. 总纲与对照",
        "order": 0,
-       "file": "日本語/01-语法/10-2.0配套笔记/00. 规范与映射.md",
-       "est": 5,
-       "quizItems": 0,
-       "tags": [],
-       "archived": false
-      },
-      {
-       "id": "gm-00-02",
-       "title": "00.1 覆盖矩阵与拆分策略",
-       "order": 0.1,
-       "file": "日本語/01-语法/10-2.0配套笔记/00.1 覆盖矩阵与拆分策略.md",
-       "est": 4,
-       "quizItems": 0,
-       "tags": [],
-       "archived": false
-      },
-      {
-       "id": "gm-00-03",
-       "title": "00.2 1.0 勘误表（BunpoNotes）",
-       "order": 0.2,
-       "file": "日本語/01-语法/10-2.0配套笔记/00.2 1.0 勘误表（BunpoNotes）.md",
-       "est": 3,
-       "quizItems": 0,
-       "tags": [],
-       "archived": false
-      },
-      {
-       "id": "gm-00-04",
-       "title": "00.3 2.0 与 1.0 对照表",
-       "order": 3,
-       "file": "日本語/01-语法/10-2.0配套笔记/00.3 2.0 与 1.0 对照表.md",
-       "est": 4,
+       "file": "日本語/01-语法/10-2.0配套笔记/00. 总纲与对照.md",
+       "est": 9,
        "quizItems": 8,
-       "tags": [],
-       "archived": false
-      },
-      {
-       "id": "gm-00-05",
-       "title": "00.5 三十课全覆盖核对表",
-       "order": 5,
-       "file": "日本語/01-语法/10-2.0配套笔记/00.5 三十课全覆盖核对表.md",
-       "est": 3,
-       "quizItems": 0,
        "tags": [],
        "archived": false
       }
@@ -1269,7 +1229,7 @@
        "title": "15. 形式名词一群",
        "order": 15,
        "file": "日本語/01-语法/10-2.0配套笔记/15. 形式名词一群.md",
-       "est": 4,
+       "est": 3,
        "quizItems": 6,
        "tags": [],
        "archived": false

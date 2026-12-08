@@ -117,6 +117,7 @@ main :is(h2, h3, h4) { scroll-margin-top: 68px; }
 .side .dir > span { display: block; margin: 12px 0 2px; color: var(--dim); font-size: 12px; letter-spacing: .06em; }
 .side a { color: var(--fg); border: 0; display: block; padding: 2px 0; }
 .side a:hover { color: var(--accent); }
+.side a[aria-current="page"]{color:var(--accent);font-weight:600;background:color-mix(in srgb,var(--accent) 9%,transparent);border-left:3px solid var(--accent);margin-left:-10px;padding-left:7px;border-radius:0 4px 4px 0}
 main { padding: 40px clamp(20px, 6vw, 88px) 100px; max-width: 880px; }
 .crumb { font-size: 12.5px; color: var(--dim); letter-spacing: .04em; margin: 0 0 6px; font-family: ui-sans-serif, system-ui, sans-serif; }
 h1 { font-size: clamp(26px, 3.4vw, 34px); line-height: 1.25; margin: .1em 0 .7em; font-weight: 650; }
