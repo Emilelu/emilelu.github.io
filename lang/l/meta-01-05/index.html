@@ -36,7 +36,7 @@
 <h2 id="二-视频源-只索引-不批量抓">二、视频源（只索引，不批量抓）</h2>
 <p>这条线<strong>不做批量抓取</strong>。名单列在这里备查，有价值再单独提需求。</p>
 <div class="tw"><table><thead><tr><th>源</th><th>状态</th><th>说明</th></tr></thead><tbody><tr><td>飯団君日語教室</td><td>仅索引</td><td>未抓；有用再提</td></tr><tr><td>hero3046</td><td>仅索引</td><td>未抓；有用再提</td></tr><tr><td>王每二</td><td>仅索引</td><td>未抓；有用再提</td></tr><tr><td>yc</td><td>仅索引</td><td>未抓；有用再提</td></tr><tr><td>周业繁</td><td>仅索引</td><td>未抓；有用再提</td></tr><tr><td>のんびり日本語教師</td><td>仅索引</td><td>未抓；有用再提</td></tr></tbody></table></div>
-<p><strong>唯一例外：昊子（「日语翻译小昊子」，mid=14371394）在服务器上自动抓</strong>。部署在 <code>182.92.230.179:/opt/bili-notes</code>，<code>run.sh</code> 的 cron 是 <code>17 4 * * *</code>（每日 04:17 CST）：先 <code>cc_get.py</code> 从自建 CookieCloud 取 cookie，再跑 <code>worker.py</code>（<code>TRANSCRIBE_MODEL=base</code>、每轮 1 条、单条上限 30 分钟），写笔记进 <code>/opt/bili-notes/vault</code> 并推回 GitHub。最近一次成功运行：2026-12-07 19:13，处理 <code>BV1DLuS6mE4c</code>（源氏物语·古文阅读 3）并 pushed。</p>
+<p><strong>唯一例外：昊子（「日语翻译小昊子」，mid=14371394）在服务器上自动抓</strong>。部署在 <code>182.92.230.179:/opt/bili-notes</code>，<code>run.sh</code> 的 cron 是 <code>17 4 * * *</code>（每日 04:17 CST）：先 <code>cc_get.py</code> 从自建 CookieCloud 取 cookie，再跑 <code>worker.py</code>（<code>TRANSCRIBE_MODEL=base</code>、每轮 1 条、单条上限 30 分钟），写笔记进 <code>/opt/bili-notes/vault</code> 并推回 GitHub。运行记录：2026-12-08 04:17 已按时跑过一轮（<code>run.log</code> 记 <code>no change</code>，无新视频）；最近一次真正处理视频是 2026-12-07 19:13，<code>BV1DLuS6mE4c</code>（源氏物语·古文阅读 3），已 pushed。</p>
 <p>本地 DSH 的定时任务 <code>schedule-2b1a6980</code> 已<strong>暂停</strong>，只作手动兜底；真正每日跑的是服务器 cron。两套不要同时开，否则会重复抓同一条。</p>
 <ul><li>日本語散料的逐册清单（练习册课号 / 讲义目录）见 <a class="wl" href="/lang/l/ja-other-98/">ja-other-98</a>。</li></ul>
 <h2 id="三-巨人肩膀-开源-公版-已接">三、巨人肩膀（开源 / 公版 / 已接）</h2>
