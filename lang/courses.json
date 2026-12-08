@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:24:53.427Z",
+ "generated": "2026-12-08T00:44:48.818Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 163,
@@ -9,7 +9,7 @@
   "brokenLinks": 0,
   "dupIds": 0,
   "missingFrontmatter": 17,
-  "missingOrder": 23
+  "missingOrder": 21
  },
  "tracks": [
   {
@@ -1556,6 +1556,31 @@
      ]
     },
     {
+     "id": "u-classical-src",
+     "lessons": [
+      {
+       "id": "ja-cl-91",
+       "title": "01. 语法形态史",
+       "order": 91,
+       "file": "日本語/延伸深入·古日语与日语史/01. 语法形态史.md",
+       "est": 7,
+       "quizItems": 5,
+       "tags": [],
+       "archived": false
+      },
+      {
+       "id": "ja-cl-92",
+       "title": "02. 词汇与文字史",
+       "order": 92,
+       "file": "日本語/延伸深入·古日语与日语史/02. 词汇与文字史.md",
+       "est": 3,
+       "quizItems": 8,
+       "tags": [],
+       "archived": false
+      }
+     ]
+    },
+    {
      "id": "u-classical-app",
      "lessons": [
       {
@@ -1749,10 +1774,6 @@
        "archived": false
       }
      ]
-    },
-    {
-     "id": "u-misc",
-     "lessons": []
     }
    ]
   },
