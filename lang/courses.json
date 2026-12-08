@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T11:48:38.921Z",
+ "generated": "2026-12-08T11:55:45.063Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 150,
@@ -1371,7 +1371,7 @@
      "lessons": [
       {
        "id": "gm-bunpo-map",
-       "title": "00.5 BunpoNotes 章→课 对照（105 章）",
+       "title": "00.5 BunpoNotes 章→课对照（105 章）",
        "order": 5,
        "file": "日本語/01-语法/10-2.0配套笔记/00.5 BunpoNotes 章一课对照.md",
        "est": 8,
