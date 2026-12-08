@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-08T09:56:51.142Z",
+ "generated": "2026-12-08T10:05:07.565Z",
  "root": "10-语言学习",
  "totals": {
-  "pages": 149,
-  "tracks": 9,
-  "units": 39,
+  "pages": 150,
+  "tracks": 10,
+  "units": 40,
   "quizItems": 943,
   "draftLessons": 0,
-  "brokenLinks": 8,
+  "brokenLinks": 0,
   "dupIds": 0,
   "missingFrontmatter": 17,
   "missingOrder": 0
@@ -1154,7 +1154,7 @@
        "title": "08. 副助词（限定与程度）",
        "order": 8,
        "file": "日本語/01-语法/10-2.0配套笔记/08. 副助词（限定与程度）.md",
-       "est": 3,
+       "est": 5,
        "quizItems": 6,
        "tags": [],
        "archived": false
@@ -1264,7 +1264,7 @@
        "title": "18. 复合接续助词",
        "order": 18,
        "file": "日本語/01-语法/10-2.0配套笔记/18. 复合接续助词.md",
-       "est": 6,
+       "est": 9,
        "quizItems": 8,
        "tags": [],
        "archived": false
@@ -1356,6 +1356,26 @@
        "file": "日本語/99. 现代例句（Tatoeba 语料）.md",
        "est": 3,
        "quizItems": 8,
+       "tags": [],
+       "archived": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jp",
+   "units": [
+    {
+     "id": "bunpo",
+     "lessons": [
+      {
+       "id": "gm-bunpo-map",
+       "title": "00.5 BunpoNotes 章→课 对照（105 章）",
+       "order": 5,
+       "file": "日本語/01-语法/10-2.0配套笔记/00.5 BunpoNotes 章一课对照.md",
+       "est": 7,
+       "quizItems": 0,
        "tags": [],
        "archived": false
       }
@@ -1474,7 +1494,7 @@
        "title": "00. 因为你会·总索引",
        "order": 100,
        "file": "日本語/01-语法/延伸深入·因为你会，所以你不会/00. 因为你会·总索引.md",
-       "est": 6,
+       "est": 9,
        "quizItems": 0,
        "tags": [],
        "archived": false
@@ -1494,7 +1514,7 @@
        "title": "02. 助词",
        "order": 102,
        "file": "日本語/01-语法/延伸深入·因为你会，所以你不会/02. 助词.md",
-       "est": 7,
+       "est": 8,
        "quizItems": 3,
        "tags": [],
        "archived": false
@@ -1504,7 +1524,7 @@
        "title": "03. 谓语·态与体",
        "order": 103,
        "file": "日本語/01-语法/延伸深入·因为你会，所以你不会/03. 谓语·态与体.md",
-       "est": 8,
+       "est": 10,
        "quizItems": 5,
        "tags": [],
        "archived": false
@@ -1514,7 +1534,7 @@
        "title": "04. 形式名词",
        "order": 104,
        "file": "日本語/01-语法/延伸深入·因为你会，所以你不会/04. 形式名词.md",
-       "est": 9,
+       "est": 11,
        "quizItems": 8,
        "tags": [],
        "archived": false
@@ -1524,7 +1544,7 @@
        "title": "05. 复句与接续",
        "order": 105,
        "file": "日本語/01-语法/延伸深入·因为你会，所以你不会/05. 复句与接续.md",
-       "est": 6,
+       "est": 9,
        "quizItems": 4,
        "tags": [],
        "archived": false
@@ -1534,7 +1554,7 @@
        "title": "06. 情态·敬语·文体",
        "order": 106,
        "file": "日本語/01-语法/延伸深入·因为你会，所以你不会/06. 情态·敬语·文体.md",
-       "est": 5,
+       "est": 6,
        "quizItems": 5,
        "tags": [],
        "archived": false
