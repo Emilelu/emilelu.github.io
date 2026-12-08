@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T10:13:04.612Z",
+ "generated": "2026-12-08T10:17:44.823Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 150,
@@ -1189,7 +1189,7 @@
        "title": "11. 情态一",
        "order": 11,
        "file": "日本語/01-语法/10-2.0配套笔记/11. 情态一.md",
-       "est": 4,
+       "est": 6,
        "quizItems": 6,
        "tags": [],
        "archived": false
@@ -1284,7 +1284,7 @@
        "title": "20. 惯用骨架：语法化的复合表达",
        "order": 20,
        "file": "日本語/01-语法/10-2.0配套笔记/20. 惯用骨架：语法化的复合表达.md",
-       "est": 5,
+       "est": 6,
        "quizItems": 8,
        "tags": [],
        "archived": false
