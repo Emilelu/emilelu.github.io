@@ -44,8 +44,10 @@ const fold = (s) => String(s).replace(/[連読補動詞語學漢體讀單習書�
 
     // 索引/课表/路线这类导航页不该压过正文页：命中时统一降权
     const META = /^(00|0\.[0-9])|总索引|索引？$|课表地图|学习路线|单元轴|规范与映射|覆盖矩阵|勘误表|核对表|需求原文|散料清单/;
-    const metaPenalty = (doc) => (META.test(norm(doc.t)) ? 0.55 : 1);
-    if (n) s += 4 + Math.min(16, Math.round(4 * Math.log2(n + 1)));   // 词频对数加权，避免高频页并列
+    // 1.0 延伸材料降权：它们是素材，正课（ja-grammar 等）应排在前面
+    const trackPenalty = (doc) => (doc.k === "ja-legacy" || /^ja-legacy-|^legacy-/.test(doc.s || "") ? 0.25 : 1);
+    const metaPenalty = (doc) => (META.test(norm(doc.t)) ? 0.55 : 1) * trackPenalty(doc);
+    if (n) s += 4 + Math.min(12, Math.round(4 * Math.log2(n + 1)));   // 词频对数加权，避免高频页并列
     return Math.round(s * metaPenalty(doc));
   };
 
