@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-08T05:18:56.238Z",
+ "generated": "2026-12-08T05:56:21.551Z",
  "root": "10-语言学习",
  "totals": {
-  "pages": 161,
+  "pages": 153,
   "tracks": 8,
-  "units": 39,
-  "quizItems": 944,
+  "units": 38,
+  "quizItems": 943,
   "draftLessons": 0,
   "brokenLinks": 0,
   "dupIds": 0,
-  "missingFrontmatter": 24,
+  "missingFrontmatter": 17,
   "missingOrder": 0
  },
  "tracks": [
@@ -1139,18 +1139,8 @@
        "title": "04. 格助词（2.0 配套笔记）",
        "order": 4,
        "file": "日本語/01-语法/10-2.0配套笔记/04. 格助词.md",
-       "est": 3,
+       "est": 5,
        "quizItems": 6,
-       "tags": [],
-       "archived": false
-      },
-      {
-       "id": "gm-04b",
-       "title": "04.1 は／が 与主题化（2.0 配套笔记）",
-       "order": 4,
-       "file": "日本語/01-语法/10-2.0配套笔记/04.1 は／が 与主题化.md",
-       "est": 3,
-       "quizItems": 5,
        "tags": [],
        "archived": false
       },
@@ -1520,7 +1510,7 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-08",
+       "id": "ja-legacy-01",
        "title": "01. 动词与词类",
        "order": 101,
        "file": "日本語/01-语法/延伸深入·因为你会，所以你不会/01. 动词与词类.md",
@@ -1530,7 +1520,7 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-09",
+       "id": "ja-legacy-02",
        "title": "02. 助词",
        "order": 102,
        "file": "日本語/01-语法/延伸深入·因为你会，所以你不会/02. 助词.md",
@@ -1540,7 +1530,7 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-10",
+       "id": "ja-legacy-03",
        "title": "03. 谓语·态与体",
        "order": 103,
        "file": "日本語/01-语法/延伸深入·因为你会，所以你不会/03. 谓语·态与体.md",
@@ -1550,17 +1540,17 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-11",
+       "id": "ja-legacy-04",
        "title": "04. 形式名词",
        "order": 104,
        "file": "日本語/01-语法/延伸深入·因为你会，所以你不会/04. 形式名词.md",
-       "est": 5,
-       "quizItems": 4,
+       "est": 9,
+       "quizItems": 8,
        "tags": [],
        "archived": false
       },
       {
-       "id": "ja-legacy-12",
+       "id": "ja-legacy-05",
        "title": "05. 复句与接续",
        "order": 105,
        "file": "日本語/01-语法/延伸深入·因为你会，所以你不会/05. 复句与接续.md",
@@ -1570,7 +1560,7 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-13",
+       "id": "ja-legacy-06",
        "title": "06. 情态·敬语·文体",
        "order": 106,
        "file": "日本語/01-语法/延伸深入·因为你会，所以你不会/06. 情态·敬语·文体.md",
@@ -1580,7 +1570,7 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-14",
+       "id": "ja-legacy-07",
        "title": "07. 视点与日汉对比",
        "order": 107,
        "file": "日本語/01-语法/延伸深入·因为你会，所以你不会/07. 视点与日汉对比.md",
@@ -1605,7 +1595,7 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-15",
+       "id": "ja-legacy-08",
        "title": "01. 助词",
        "order": 201,
        "file": "日本語/01-语法/延伸深入·深入日语语法/01. 助词.md",
@@ -1615,7 +1605,7 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-16",
+       "id": "ja-legacy-09",
        "title": "02. 名词与名词化",
        "order": 202,
        "file": "日本語/01-语法/延伸深入·深入日语语法/02. 名词与名词化.md",
@@ -1625,7 +1615,7 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-17",
+       "id": "ja-legacy-10",
        "title": "03. 动词·授受·态",
        "order": 203,
        "file": "日本語/01-语法/延伸深入·深入日语语法/03. 动词·授受·态.md",
@@ -1635,7 +1625,7 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-18",
+       "id": "ja-legacy-11",
        "title": "04. 复句与接续",
        "order": 204,
        "file": "日本語/01-语法/延伸深入·深入日语语法/04. 复句与接续.md",
@@ -1645,7 +1635,7 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-19",
+       "id": "ja-legacy-12",
        "title": "05. 情态·敬语·文体",
        "order": 205,
        "file": "日本語/01-语法/延伸深入·深入日语语法/05. 情态·敬语·文体.md",
@@ -1655,7 +1645,7 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-20",
+       "id": "ja-legacy-13",
        "title": "06. 谓语结构·文体",
        "order": 206,
        "file": "日本語/01-语法/延伸深入·深入日语语法/06. 谓语结构·文体.md",
@@ -1665,7 +1655,7 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-21",
+       "id": "ja-legacy-14",
        "title": "07. 语法体系总论",
        "order": 207,
        "file": "日本語/01-语法/延伸深入·深入日语语法/07. 语法体系总论.md",
@@ -1675,87 +1665,12 @@
        "archived": false
       },
       {
-       "id": "ja-legacy-22",
+       "id": "ja-legacy-15",
        "title": "08. 词汇与构词",
        "order": 208,
        "file": "日本語/01-语法/延伸深入·深入日语语法/08. 词汇与构词.md",
        "est": 3,
        "quizItems": 4,
-       "tags": [],
-       "archived": false
-      }
-     ]
-    },
-    {
-     "id": "u-legacy-original",
-     "lessons": [
-      {
-       "id": "ja-legacy-01",
-       "title": "0. 综合",
-       "order": 0,
-       "file": "日本語/01-语法/延伸深入·因为你会（原文 113 期·2026-09 合并前）/0. 综合.md",
-       "est": 7,
-       "quizItems": 0,
-       "tags": [],
-       "archived": false
-      },
-      {
-       "id": "ja-legacy-02",
-       "title": "1. 基础",
-       "order": 1,
-       "file": "日本語/01-语法/延伸深入·因为你会（原文 113 期·2026-09 合并前）/1. 基础.md",
-       "est": 7,
-       "quizItems": 0,
-       "tags": [],
-       "archived": false
-      },
-      {
-       "id": "ja-legacy-03",
-       "title": "2. 基本構造",
-       "order": 2,
-       "file": "日本語/01-语法/延伸深入·因为你会（原文 113 期·2026-09 合并前）/2. 基本構造.md",
-       "est": 14,
-       "quizItems": 0,
-       "tags": [],
-       "archived": false
-      },
-      {
-       "id": "ja-legacy-04",
-       "title": "3. 形式体言",
-       "order": 3,
-       "file": "日本語/01-语法/延伸深入·因为你会（原文 113 期·2026-09 合并前）/3. 形式体言.md",
-       "est": 9,
-       "quizItems": 0,
-       "tags": [],
-       "archived": false
-      },
-      {
-       "id": "ja-legacy-05",
-       "title": "4. 时态&情态",
-       "order": 4,
-       "file": "日本語/01-语法/延伸深入·因为你会（原文 113 期·2026-09 合并前）/4. 时态&情态.md",
-       "est": 13,
-       "quizItems": 0,
-       "tags": [],
-       "archived": false
-      },
-      {
-       "id": "ja-legacy-06",
-       "title": "5. 复合结构",
-       "order": 5,
-       "file": "日本語/01-语法/延伸深入·因为你会（原文 113 期·2026-09 合并前）/5. 复合结构.md",
-       "est": 9,
-       "quizItems": 0,
-       "tags": [],
-       "archived": false
-      },
-      {
-       "id": "ja-legacy-07",
-       "title": "7. 拾遗",
-       "order": 7,
-       "file": "日本語/01-语法/延伸深入·因为你会（原文 113 期·2026-09 合并前）/7. 拾遗.md",
-       "est": 6,
-       "quizItems": 0,
        "tags": [],
        "archived": false
       }
