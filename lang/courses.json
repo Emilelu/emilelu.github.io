@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T10:17:44.823Z",
+ "generated": "2026-12-08T10:25:51.071Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 150,
@@ -1144,7 +1144,7 @@
        "title": "07. 时与体",
        "order": 7,
        "file": "日本語/01-语法/10-2.0配套笔记/07. 时与体.md",
-       "est": 4,
+       "est": 5,
        "quizItems": 6,
        "tags": [],
        "archived": false
@@ -1284,7 +1284,7 @@
        "title": "20. 惯用骨架：语法化的复合表达",
        "order": 20,
        "file": "日本語/01-语法/10-2.0配套笔记/20. 惯用骨架：语法化的复合表达.md",
-       "est": 6,
+       "est": 8,
        "quizItems": 8,
        "tags": [],
        "archived": false
