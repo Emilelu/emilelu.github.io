@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T10:25:51.071Z",
+ "generated": "2026-12-08T10:30:48.248Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 150,
@@ -1209,7 +1209,7 @@
        "title": "13. 复句的层级",
        "order": 13,
        "file": "日本語/01-语法/10-2.0配套笔记/13. 复句的层级.md",
-       "est": 5,
+       "est": 7,
        "quizItems": 6,
        "tags": [],
        "archived": false
@@ -1219,7 +1219,7 @@
        "title": "14. こと与の",
        "order": 14,
        "file": "日本語/01-语法/10-2.0配套笔记/14. こと与の.md",
-       "est": 4,
+       "est": 6,
        "quizItems": 6,
        "tags": [],
        "archived": false
