@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T10:30:48.248Z",
+ "generated": "2026-12-08T10:36:01.627Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 150,
@@ -1274,7 +1274,7 @@
        "title": "19. 时体扩展、难易与判断视角",
        "order": 19,
        "file": "日本語/01-语法/10-2.0配套笔记/19. 时体扩展、难易与判断视角.md",
-       "est": 5,
+       "est": 7,
        "quizItems": 8,
        "tags": [],
        "archived": false
@@ -1284,7 +1284,7 @@
        "title": "20. 惯用骨架：语法化的复合表达",
        "order": 20,
        "file": "日本語/01-语法/10-2.0配套笔记/20. 惯用骨架：语法化的复合表达.md",
-       "est": 8,
+       "est": 10,
        "quizItems": 8,
        "tags": [],
        "archived": false
@@ -1309,7 +1309,7 @@
        "title": "22. 文体与角色语",
        "order": 22,
        "file": "日本語/01-语法/10-2.0配套笔记/22. 文体与角色语.md",
-       "est": 5,
+       "est": 7,
        "quizItems": 6,
        "tags": [],
        "archived": false
@@ -1339,7 +1339,7 @@
        "title": "25. 视点与格交替",
        "order": 25,
        "file": "日本語/01-语法/10-2.0配套笔记/25. 视点与格交替.md",
-       "est": 5,
+       "est": 8,
        "quizItems": 6,
        "tags": [],
        "archived": false
