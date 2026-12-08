@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T10:08:52.220Z",
+ "generated": "2026-12-08T10:13:04.612Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 150,
@@ -1174,7 +1174,7 @@
        "title": "10. 愿望与并列",
        "order": 10,
        "file": "日本語/01-语法/10-2.0配套笔记/10. 愿望与并列.md",
-       "est": 4,
+       "est": 6,
        "quizItems": 6,
        "tags": [],
        "archived": false
@@ -1209,7 +1209,7 @@
        "title": "13. 复句的层级",
        "order": 13,
        "file": "日本語/01-语法/10-2.0配套笔记/13. 复句的层级.md",
-       "est": 4,
+       "est": 5,
        "quizItems": 6,
        "tags": [],
        "archived": false
