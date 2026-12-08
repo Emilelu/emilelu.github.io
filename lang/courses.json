@@ -1,11 +1,12 @@
 {
- "generated": "2026-12-08T00:51:31.621Z",
+ "generated": "2026-12-08T01:00:32.559Z",
  "root": "10-语言学习",
  "totals": {
   "pages": 163,
   "tracks": 8,
   "units": 38,
   "quizItems": 994,
+  "draftLessons": 9,
   "brokenLinks": 0,
   "dupIds": 0,
   "missingFrontmatter": 17,
