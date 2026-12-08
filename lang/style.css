@@ -379,9 +379,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 /* 打印：只留正文，去掉导航、工具条与悬浮目录 */
 @media print {
   .side, .topnav, .skip, .study, .pager, .tocrail, .edit, .searchbox, #cmdk, .foot,
-  .crumb, .backlinks, .theme-btn, footer { display: none !important; }
+  .crumb, .backlinks, .themebtn, .sidebtn, .nav-search, footer { display: none !important; }
+  /* 打印时把折叠的答案展开：纸上没法点开 */
+  details > *:not(summary) { display: block !important; }
+  details summary { list-style: none; }
   .wrap { display: block; }
-  main { max-width: none; padding: 0; }
+  /* 网格在打印下必须塌成单列，否则正文被挤进 268px 的侧栏格 */
+  .shell { display: block !important; }
+  header.top { display: none !important; }
+  main { max-width: none; width: 100%; padding: 0; }
   body { background: #fff; color: #000; font-size: 11.5pt; }
   a { color: #000; text-decoration: none; }
   pre, table, figure, blockquote { break-inside: avoid; page-break-inside: avoid; }
